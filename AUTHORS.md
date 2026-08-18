@@ -38,6 +38,15 @@ parsing, the unchecked regex match — this project deviates deliberately and sa
 so in a comment at the point of deviation, so the difference is visible to anyone
 comparing the two.
 
+## Test infrastructure
+
+The live end-to-end suite runs against **adsim**, an OpenLDAP-based Active
+Directory simulator written by **Brian Webb**
+(`gitlab.com/test-and-learn-yo/adsim`), vendored into `e2e/adsim/`. Testing
+against a directory server written independently of this library is what
+exposed six portability defects that the in-repo mock could not, by
+construction, detect.
+
 ## Built on
 
 - [`ldapts`](https://github.com/ldapts/ldapts) — the LDAP client this library

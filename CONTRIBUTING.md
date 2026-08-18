@@ -29,6 +29,22 @@ Useful scripts:
 No live Active Directory is needed. The test suite spins up a mock LDAP server
 with a realistic AD schema fixture on an ephemeral port.
 
+### Live end-to-end tests
+
+There is a second suite that runs against a real LDAP server in Docker:
+
+```bash
+npm run e2e:up      # start the bundled AD simulator
+npm run test:e2e    # run the live suite
+npm run e2e:down    # tear it down
+```
+
+It skips itself if no directory is reachable, so it is safe to run without
+Docker. **If you change how filters are built, run it.** The mock server models
+Active Directory and therefore agrees with whatever this library assumes; the
+live suite is what catches assumptions that are simply wrong. It has already
+found six defects that the mock suite passed — see [e2e/README.md](e2e/README.md).
+
 ### Two packages, one repository
 
 `packages/activedirectory` is the library; `packages/activedirectory-tui` is the

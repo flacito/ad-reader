@@ -1,0 +1,326 @@
+# ============================================================
+# Microsoft Active Directory Schema for OpenLDAP
+# Attribute Type and Object Class Definitions
+# Using official Microsoft OID arcs:
+#   1.2.840.113556.1.4.* (AD attributes)
+#   1.2.840.113556.1.2.* (AD attributes - older arc)
+#   1.2.840.113556.1.5.* (AD objectClasses)
+#   1.2.840.113556.1.3.* (AD objectClasses - older arc)
+#
+# NOTE: Attributes already defined in core.schema, cosine.schema,
+# or inetorgperson.schema are NOT redefined here. These include:
+#   cn, sn, givenName, displayName, title, description, mail,
+#   telephoneNumber, member, manager, name, distinguishedName,
+#   userPassword, ou, o, l, st, postalCode, street
+# ============================================================
+
+# -----------------------------------------------------------
+# Attribute Type Definitions
+# -----------------------------------------------------------
+
+# sAMAccountName - Security Account Manager account name
+attributetype ( 1.2.840.113556.1.4.221
+    NAME 'sAMAccountName'
+    DESC 'SAM account name'
+    EQUALITY caseIgnoreMatch
+    SUBSTR caseIgnoreSubstringsMatch
+    SYNTAX 1.3.6.1.4.1.1466.115.121.1.15
+    SINGLE-VALUE )
+
+# userPrincipalName - UPN (user@domain)
+attributetype ( 1.2.840.113556.1.4.656
+    NAME 'userPrincipalName'
+    DESC 'User principal name'
+    EQUALITY caseIgnoreMatch
+    SUBSTR caseIgnoreSubstringsMatch
+    SYNTAX 1.3.6.1.4.1.1466.115.121.1.15
+    SINGLE-VALUE )
+
+# sAMAccountType - SAM account type code
+attributetype ( 1.2.840.113556.1.4.302
+    NAME 'sAMAccountType'
+    DESC 'SAM account type'
+    EQUALITY integerMatch
+    SYNTAX 1.3.6.1.4.1.1466.115.121.1.27
+    SINGLE-VALUE )
+
+# userAccountControl - Account control flags
+attributetype ( 1.2.840.113556.1.4.8
+    NAME 'userAccountControl'
+    DESC 'User account control flags'
+    EQUALITY integerMatch
+    SYNTAX 1.3.6.1.4.1.1466.115.121.1.27
+    SINGLE-VALUE )
+
+# objectSid - Security Identifier
+attributetype ( 1.2.840.113556.1.4.146
+    NAME 'objectSid'
+    DESC 'Object security identifier'
+    EQUALITY octetStringMatch
+    SYNTAX 1.3.6.1.4.1.1466.115.121.1.40
+    SINGLE-VALUE )
+
+# objectGUID - Globally Unique Identifier
+attributetype ( 1.2.840.113556.1.4.2
+    NAME 'objectGUID'
+    DESC 'Object globally unique identifier'
+    EQUALITY octetStringMatch
+    SYNTAX 1.3.6.1.4.1.1466.115.121.1.40
+    SINGLE-VALUE )
+
+# objectCategory - Object category DN
+attributetype ( 1.2.840.113556.1.4.782
+    NAME 'objectCategory'
+    DESC 'Object category'
+    EQUALITY caseIgnoreMatch
+    SYNTAX 1.3.6.1.4.1.1466.115.121.1.15
+    SINGLE-VALUE )
+
+# primaryGroupID - Primary group RID
+attributetype ( 1.2.840.113556.1.4.98
+    NAME 'primaryGroupID'
+    DESC 'Primary group RID'
+    EQUALITY integerMatch
+    SYNTAX 1.3.6.1.4.1.1466.115.121.1.27
+    SINGLE-VALUE )
+
+# instanceType - Instance type flags
+attributetype ( 1.2.840.113556.1.4.25
+    NAME 'instanceType'
+    DESC 'Instance type flags'
+    EQUALITY integerMatch
+    SYNTAX 1.3.6.1.4.1.1466.115.121.1.27
+    SINGLE-VALUE )
+
+# whenCreated - Creation timestamp
+attributetype ( 1.2.840.113556.1.2.8
+    NAME 'whenCreated'
+    DESC 'Creation timestamp'
+    EQUALITY generalizedTimeMatch
+    ORDERING generalizedTimeOrderingMatch
+    SYNTAX 1.3.6.1.4.1.1466.115.121.1.24
+    SINGLE-VALUE )
+
+# whenChanged - Last modification timestamp
+attributetype ( 1.2.840.113556.1.2.3
+    NAME 'whenChanged'
+    DESC 'Last modification timestamp'
+    EQUALITY generalizedTimeMatch
+    ORDERING generalizedTimeOrderingMatch
+    SYNTAX 1.3.6.1.4.1.1466.115.121.1.24
+    SINGLE-VALUE )
+
+# pwdLastSet - Password last set (Windows FILETIME)
+attributetype ( 1.2.840.113556.1.4.96
+    NAME 'pwdLastSet'
+    DESC 'Password last set timestamp'
+    EQUALITY integerMatch
+    SYNTAX 1.3.6.1.4.1.1466.115.121.1.27
+    SINGLE-VALUE )
+
+# lastLogon - Last logon timestamp
+attributetype ( 1.2.840.113556.1.4.52
+    NAME 'lastLogon'
+    DESC 'Last logon timestamp'
+    EQUALITY integerMatch
+    SYNTAX 1.3.6.1.4.1.1466.115.121.1.27
+    SINGLE-VALUE )
+
+# lastLogonTimestamp - Replicated last logon
+attributetype ( 1.2.840.113556.1.4.1696
+    NAME 'lastLogonTimestamp'
+    DESC 'Replicated last logon timestamp'
+    EQUALITY integerMatch
+    SYNTAX 1.3.6.1.4.1.1466.115.121.1.27
+    SINGLE-VALUE )
+
+# accountExpires - Account expiration timestamp
+attributetype ( 1.2.840.113556.1.4.159
+    NAME 'accountExpires'
+    DESC 'Account expiration timestamp'
+    EQUALITY integerMatch
+    SYNTAX 1.3.6.1.4.1.1466.115.121.1.27
+    SINGLE-VALUE )
+
+# lockoutTime - Account lockout timestamp
+attributetype ( 1.2.840.113556.1.4.144
+    NAME 'lockoutTime'
+    DESC 'Account lockout timestamp'
+    EQUALITY integerMatch
+    SYNTAX 1.3.6.1.4.1.1466.115.121.1.27
+    SINGLE-VALUE )
+
+# logonCount - Logon count
+attributetype ( 1.2.840.113556.1.4.7
+    NAME 'logonCount'
+    DESC 'Logon count'
+    EQUALITY integerMatch
+    SYNTAX 1.3.6.1.4.1.1466.115.121.1.27
+    SINGLE-VALUE )
+
+# codePage - Code page
+attributetype ( 1.2.840.113556.1.4.26
+    NAME 'codePage'
+    DESC 'Code page'
+    EQUALITY integerMatch
+    SYNTAX 1.3.6.1.4.1.1466.115.121.1.27
+    SINGLE-VALUE )
+
+# countryCode - Country code (integer)
+attributetype ( 1.2.840.113556.1.4.27
+    NAME 'countryCode'
+    DESC 'Country code integer'
+    EQUALITY integerMatch
+    SYNTAX 1.3.6.1.4.1.1466.115.121.1.27
+    SINGLE-VALUE )
+
+# badPwdCount - Bad password count
+attributetype ( 1.2.840.113556.1.4.12
+    NAME 'badPwdCount'
+    DESC 'Bad password attempt count'
+    EQUALITY integerMatch
+    SYNTAX 1.3.6.1.4.1.1466.115.121.1.27
+    SINGLE-VALUE )
+
+# badPasswordTime - Last bad password timestamp
+attributetype ( 1.2.840.113556.1.4.49
+    NAME 'badPasswordTime'
+    DESC 'Last bad password timestamp'
+    EQUALITY integerMatch
+    SYNTAX 1.3.6.1.4.1.1466.115.121.1.27
+    SINGLE-VALUE )
+
+# groupType - Group type and scope flags
+attributetype ( 1.2.840.113556.1.4.750
+    NAME 'groupType'
+    DESC 'Group type flags'
+    EQUALITY integerMatch
+    SYNTAX 1.3.6.1.4.1.1466.115.121.1.27
+    SINGLE-VALUE )
+
+# managedBy - Managing entity DN
+attributetype ( 1.2.840.113556.1.4.1301
+    NAME 'managedBy'
+    DESC 'DN of managing entity'
+    EQUALITY distinguishedNameMatch
+    SYNTAX 1.3.6.1.4.1.1466.115.121.1.12
+    SINGLE-VALUE )
+
+# adminCount - Admin count flag
+attributetype ( 1.2.840.113556.1.4.150
+    NAME 'adminCount'
+    DESC 'Admin count flag'
+    EQUALITY integerMatch
+    SYNTAX 1.3.6.1.4.1.1466.115.121.1.27
+    SINGLE-VALUE )
+
+# servicePrincipalName - SPN
+attributetype ( 1.2.840.113556.1.4.771
+    NAME 'servicePrincipalName'
+    DESC 'Service principal names'
+    EQUALITY caseIgnoreMatch
+    SYNTAX 1.3.6.1.4.1.1466.115.121.1.15 )
+
+# proxyAddresses - Proxy addresses (SMTP, etc.)
+attributetype ( 1.2.840.113556.1.2.210
+    NAME 'proxyAddresses'
+    DESC 'Proxy addresses'
+    EQUALITY caseIgnoreMatch
+    SYNTAX 1.3.6.1.4.1.1466.115.121.1.15 )
+
+# department - Department name
+attributetype ( 1.2.840.113556.1.2.141
+    NAME 'department'
+    DESC 'Department'
+    EQUALITY caseIgnoreMatch
+    SUBSTR caseIgnoreSubstringsMatch
+    SYNTAX 1.3.6.1.4.1.1466.115.121.1.15
+    SINGLE-VALUE )
+
+# company - Company name
+attributetype ( 1.2.840.113556.1.2.146
+    NAME 'company'
+    DESC 'Company name'
+    EQUALITY caseIgnoreMatch
+    SUBSTR caseIgnoreSubstringsMatch
+    SYNTAX 1.3.6.1.4.1.1466.115.121.1.15
+    SINGLE-VALUE )
+
+# msDS-PrincipalName
+attributetype ( 1.2.840.113556.1.4.1865
+    NAME 'msDS-PrincipalName'
+    DESC 'Principal name'
+    EQUALITY caseIgnoreMatch
+    SYNTAX 1.3.6.1.4.1.1466.115.121.1.15
+    SINGLE-VALUE )
+
+# uSNCreated - Update sequence number at creation
+attributetype ( 1.2.840.113556.1.2.19
+    NAME 'uSNCreated'
+    DESC 'USN at creation'
+    EQUALITY integerMatch
+    SYNTAX 1.3.6.1.4.1.1466.115.121.1.27
+    SINGLE-VALUE )
+
+# uSNChanged - Update sequence number at last change
+attributetype ( 1.2.840.113556.1.2.120
+    NAME 'uSNChanged'
+    DESC 'USN at last change'
+    EQUALITY integerMatch
+    SYNTAX 1.3.6.1.4.1.1466.115.121.1.27
+    SINGLE-VALUE )
+
+# NOTE: memberOf (OID 1.2.840.113556.1.2.102) is NOT defined here.
+# The OpenLDAP memberOf overlay registers it automatically when loaded.
+# The osixia/openldap image includes built-in memberOf overlay config.
+
+# -----------------------------------------------------------
+# Object Class Definitions
+# -----------------------------------------------------------
+
+# container - AD container object (CN=Users, CN=Builtin, etc.)
+objectclass ( 1.2.840.113556.1.3.23
+    NAME 'container'
+    DESC 'AD container object'
+    SUP top STRUCTURAL
+    MUST ( cn )
+    MAY ( description $ whenCreated $ whenChanged $ objectCategory $
+          instanceType $ objectGUID ) )
+
+# user - AD user account (inherits from inetOrgPerson)
+objectclass ( 1.2.840.113556.1.5.9
+    NAME 'user'
+    DESC 'AD user account'
+    SUP inetOrgPerson STRUCTURAL
+    MAY ( sAMAccountName $ userPrincipalName $ sAMAccountType $
+          userAccountControl $ objectSid $ objectGUID $ objectCategory $
+          primaryGroupID $ instanceType $ whenCreated $ whenChanged $
+          pwdLastSet $ lastLogon $ lastLogonTimestamp $ accountExpires $
+          lockoutTime $ logonCount $ codePage $ countryCode $
+          badPwdCount $ badPasswordTime $ adminCount $
+          servicePrincipalName $ proxyAddresses $
+          department $ company $ managedBy $
+          msDS-PrincipalName $ uSNCreated $ uSNChanged ) )
+
+# group - AD group object
+objectclass ( 1.2.840.113556.1.5.8
+    NAME 'group'
+    DESC 'AD security or distribution group'
+    SUP top STRUCTURAL
+    MUST ( cn )
+    MAY ( member $ sAMAccountName $ sAMAccountType $ groupType $
+          objectSid $ objectGUID $ objectCategory $ instanceType $
+          whenCreated $ whenChanged $ managedBy $ adminCount $
+          description $ displayName $ mail $ proxyAddresses $
+          uSNCreated $ uSNChanged ) )
+
+# organizationalUnit - already exists in core, but we add AD MAY attributes
+# (we do NOT redefine it; AD attributes are added via auxiliary class below)
+
+# msADobject - Auxiliary class to attach AD attributes to any object
+objectclass ( 1.2.840.113556.1.3.9999
+    NAME 'msADobject'
+    DESC 'Auxiliary class for AD operational attributes'
+    SUP top AUXILIARY
+    MAY ( objectSid $ objectGUID $ objectCategory $ instanceType $
+          whenCreated $ whenChanged $ uSNCreated $ uSNChanged ) )

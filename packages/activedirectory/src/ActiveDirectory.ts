@@ -9,12 +9,17 @@ import type { Entry, Filter } from 'ldapts'
 
 import { ReadOnlyClient } from './client/ReadOnlyClient.js'
 import { resolveOptions, type ResolvedOptions, toClientOptions } from './client/connection.js'
-import { distinguishedNamesEqual } from './dn/index.js'
+import {
+  distinguishedNamesEqual,
+  isDistinguishedName,
+  normalizeDistinguishedName,
+} from './dn/index.js'
 import { AuthenticationError, ConfigurationError } from './errors.js'
 import {
   all,
   allGroupsFilter,
   allUsersFilter,
+  any,
   groupFilter,
   hasMemberFilter,
   memberOfFilter,
@@ -31,10 +36,35 @@ export interface FindResult {
   other: Entry[]
 }
 
+/** LDAP result code for a base DN that does not exist. */
+const NO_SUCH_OBJECT = 32
+
+/** LDAP result code for a name the server could not parse as a DN. */
+const INVALID_DN_SYNTAX = 34
+
+function isInvalidDnSyntax(error: unknown): boolean {
+  const code = (error as { code?: number } | undefined)?.code
+  const name = (error as { name?: string } | undefined)?.name
+  return code === INVALID_DN_SYNTAX || name === 'InvalidDNSyntaxError'
+}
+
+/** OID Active Directory advertises in `supportedCapabilities`. */
+const LDAP_CAP_ACTIVE_DIRECTORY = '1.2.840.113556.1.4.800'
+
+/** Case-insensitive key for a DN, so cycle detection is not defeated by case. */
+function keyForDn(dn: string): string {
+  try {
+    return normalizeDistinguishedName(dn)
+  } catch {
+    return dn.toLowerCase()
+  }
+}
+
 export class ActiveDirectory {
   readonly #config: ResolvedOptions
   #client: ReadOnlyClient | undefined
   #connecting: Promise<ReadOnlyClient> | undefined
+  #inChainSupported: boolean | undefined
 
   constructor(options: ActiveDirectoryOptions) {
     this.#config = resolveOptions(options)
@@ -71,6 +101,15 @@ export class ActiveDirectory {
       return true
     } catch (error) {
       if (error instanceof AuthenticationError) return false
+
+      // A bind name the directory cannot parse is a failed authentication, not
+      // an infrastructure failure. Letting `invalidDNSyntax` escape means any
+      // login form is one odd username away from an unhandled exception — and
+      // it is reachable on purpose, since which names parse is server-specific.
+      // Binding by userPrincipalName, for instance, is an AD extension that
+      // plain LDAP servers reject outright.
+      if (isInvalidDnSyntax(error)) return false
+
       throw error
     } finally {
       await client.unbind()
@@ -79,18 +118,31 @@ export class ActiveDirectory {
 
   /** Finds a single user by `sAMAccountName`, `userPrincipalName`, or DN. */
   async findUser(username: string, options: SearchOptions = {}): Promise<User | undefined> {
-    const entries = await this.#search(userFilter(username), options, 'user')
+    if (isDistinguishedName(username)) {
+      return (await this.#readByDn(username, await this.#allUsers(), options, 'user')) as
+        | User
+        | undefined
+    }
+
+    const filter = userFilter(username, await this.#userFilterOptions())
+    const entries = await this.#search(filter, options, 'user')
     return entries[0] as User | undefined
   }
 
   /** Finds every user matching the supplied filter, or all users. */
   async findUsers(options: SearchOptions = {}): Promise<User[]> {
-    const entries = await this.#search(allUsersFilter(), options, 'user')
+    const entries = await this.#search(await this.#allUsers(), options, 'user')
     return entries as User[]
   }
 
   /** Finds a single group by `cn` or DN. */
   async findGroup(groupName: string, options: SearchOptions = {}): Promise<Group | undefined> {
+    if (isDistinguishedName(groupName)) {
+      return (await this.#readByDn(groupName, allGroupsFilter(), options, 'group')) as
+        | Group
+        | undefined
+    }
+
     const entries = await this.#search(groupFilter(groupName), options, 'group')
     return entries[0] as Group | undefined
   }
@@ -195,12 +247,27 @@ export class ActiveDirectory {
     const group = await this.findGroup(groupName, { attributes: ['dn', 'distinguishedName'] })
     if (!group) return []
 
+    const recursive = options.recursive ?? true
+    const attributes = options.attributes ?? [...this.#config.defaultAttributes.user]
+
     // Standing on the group side of the relationship, so query the members'
     // `memberOf` back-link rather than the group's forward `member` attribute.
+    if (!recursive || (await this.#isActiveDirectory())) {
+      const entries = await search(await this.#connect(), this.#config, {
+        ...options,
+        filter: all(await this.#allUsers(), memberOfFilter(group.dn, recursive)),
+        attributes,
+      })
+      return entries as User[]
+    }
+
+    // Without the server-side matching rule, expand the group tree first and
+    // then ask for members of any group in it.
+    const groupDns = await this.#expandNestedGroups(group.dn, options)
     const entries = await search(await this.#connect(), this.#config, {
       ...options,
-      filter: all(allUsersFilter(), memberOfFilter(group.dn, options.recursive ?? true)),
-      attributes: options.attributes ?? [...this.#config.defaultAttributes.user],
+      filter: all(await this.#allUsers(), any(...groupDns.map((dn) => memberOfFilter(dn, false)))),
+      attributes,
     })
 
     return entries as User[]
@@ -212,8 +279,14 @@ export class ActiveDirectory {
    * Read anonymously against a base-scoped empty DN, which is how a client
    * discovers naming contexts and supported controls before it knows anything
    * else about the server.
+   *
+   * Requests `'+'` alongside `'*'` because the interesting rootDSE attributes —
+   * `namingContexts`, `supportedControl`, `supportedCapabilities` — are
+   * *operational*. Active Directory returns them for `'*'` anyway; most other
+   * servers return nothing useful without `'+'`, so asking only for `'*'` works
+   * on AD and quietly yields an almost-empty entry everywhere else.
    */
-  async getRootDSE(attributes: string[] = ['*']): Promise<Entry | undefined> {
+  async getRootDSE(attributes: string[] = ['*', '+']): Promise<Entry | undefined> {
     const client = new ReadOnlyClient(toClientOptions(this.#config))
 
     try {
@@ -234,18 +307,198 @@ export class ActiveDirectory {
     const client = this.#client
     this.#client = undefined
     this.#connecting = undefined
+    this.#inChainSupported = undefined
     if (client) await client.unbind()
   }
 
   /** Groups that list `dn` as a member. */
   async #groupsContaining(dn: string, options: MembershipOptions): Promise<Group[]> {
-    const entries = await search(await this.#connect(), this.#config, {
-      ...options,
-      filter: all(allGroupsFilter(), hasMemberFilter(dn, options.recursive ?? true)),
-      attributes: options.attributes ?? [...this.#config.defaultAttributes.group],
-    })
+    const recursive = options.recursive ?? true
+    const attributes = options.attributes ?? [...this.#config.defaultAttributes.group]
 
-    return entries as Group[]
+    if (!recursive || (await this.#isActiveDirectory())) {
+      const entries = await search(await this.#connect(), this.#config, {
+        ...options,
+        filter: all(allGroupsFilter(), hasMemberFilter(dn, recursive)),
+        attributes,
+      })
+      return entries as Group[]
+    }
+
+    return this.#groupsContainingClientSide(dn, options, attributes)
+  }
+
+  /**
+   * Resolves nested group membership without the server's help.
+   *
+   * Walks outward from `dn` one level at a time, tracking DNs already seen.
+   * That bookkeeping is not optional: directories routinely contain membership
+   * cycles (group A in group B, group B in group A), and a walk without it
+   * recurses until it runs out of memory. AD's server-side matching rule is
+   * immune to this, which is why it is preferred when available.
+   */
+  async #groupsContainingClientSide(
+    dn: string,
+    options: MembershipOptions,
+    attributes: string[],
+  ): Promise<Group[]> {
+    const client = await this.#connect()
+    const seen = new Set<string>()
+    const collected: Group[] = []
+    let frontier = [dn]
+
+    while (frontier.length > 0) {
+      const found = await Promise.all(
+        frontier.map((member) =>
+          search(client, this.#config, {
+            ...options,
+            filter: all(allGroupsFilter(), hasMemberFilter(member, false)),
+            attributes: [...new Set([...attributes, 'dn', 'distinguishedName'])],
+          }),
+        ),
+      )
+
+      const next: string[] = []
+      for (const group of found.flat() as Group[]) {
+        const key = keyForDn(group.dn)
+        if (seen.has(key)) continue
+
+        seen.add(key)
+        collected.push(group)
+        next.push(group.dn)
+      }
+
+      frontier = next
+    }
+
+    return collected
+  }
+
+  /**
+   * Every group nested beneath `groupDn`, plus the group itself.
+   *
+   * The mirror of {@link #groupsContainingClientSide}, walking inward instead of
+   * outward, and cycle-safe for the same reason.
+   */
+  async #expandNestedGroups(groupDn: string, options: MembershipOptions): Promise<string[]> {
+    const client = await this.#connect()
+    const seen = new Set<string>([keyForDn(groupDn)])
+    const collected = [groupDn]
+    let frontier = [groupDn]
+
+    while (frontier.length > 0) {
+      const found = await Promise.all(
+        frontier.map((parent) =>
+          search(client, this.#config, {
+            ...options,
+            filter: all(allGroupsFilter(), memberOfFilter(parent, false)),
+            attributes: ['dn', 'distinguishedName'],
+          }),
+        ),
+      )
+
+      const next: string[] = []
+      for (const group of found.flat()) {
+        const key = keyForDn(group.dn)
+        if (seen.has(key)) continue
+
+        seen.add(key)
+        collected.push(group.dn)
+        next.push(group.dn)
+      }
+
+      frontier = next
+    }
+
+    return collected
+  }
+
+  /**
+   * Reads a single entry by its distinguished name.
+   *
+   * Uses a base-scoped search on the DN rather than filtering on a
+   * `distinguishedName` attribute. That attribute is synthesised by Active
+   * Directory and is simply absent on most other LDAP servers, so filtering on
+   * it finds nothing there — while a base-scoped read is the standard way to
+   * fetch an entry by DN and works everywhere.
+   *
+   * A DN that does not exist yields `noSuchObject`, which is a legitimate "not
+   * found" here rather than an error worth propagating.
+   */
+  async #readByDn(
+    dn: string,
+    filter: Filter,
+    options: SearchOptions,
+    kind: 'user' | 'group',
+  ): Promise<Entry | undefined> {
+    try {
+      const entries = await search(await this.#connect(), this.#config, {
+        ...options,
+        baseDN: dn,
+        scope: 'base',
+        filter,
+        attributes: options.attributes ?? [...this.#config.defaultAttributes[kind]],
+      })
+      return entries[0]
+    } catch (error) {
+      if ((error as { code?: number }).code === NO_SUCH_OBJECT) return undefined
+      throw error
+    }
+  }
+
+  /**
+   * The user-matching filter appropriate to this directory.
+   *
+   * Machine accounts are excluded only on real Active Directory — see
+   * {@link allUsersFilter} for why doing it unconditionally makes every user
+   * lookup return nothing on directories without a `computer` class.
+   */
+  async #allUsers(): Promise<Filter> {
+    return allUsersFilter(await this.#userFilterOptions())
+  }
+
+  async #userFilterOptions(): Promise<{ excludeComputers: boolean }> {
+    return { excludeComputers: await this.#isActiveDirectory() }
+  }
+
+  /**
+   * Whether the directory can resolve nested membership itself.
+   *
+   * Active Directory advertises `LDAP_CAP_ACTIVE_DIRECTORY_OID` in the
+   * rootDSE's `supportedCapabilities`. Other servers — including the
+   * OpenLDAP-backed simulators commonly used for testing, and plain LDAP
+   * directories generally — do not, and silently return *zero results* for a
+   * filter using the matching rule rather than reporting an error.
+   *
+   * That silence is the reason this probe exists. Without it, `recursive: true`
+   * (the default) would appear to work and simply report that nobody is a
+   * member of anything.
+   *
+   * Probed once per instance and cached; a failure is treated as "not
+   * supported", which costs a slower code path rather than a wrong answer.
+   */
+  async #isActiveDirectory(): Promise<boolean> {
+    if (this.#inChainSupported !== undefined) return this.#inChainSupported
+
+    this.#inChainSupported = await (async () => {
+      try {
+        const client = await this.#connect()
+        const { searchEntries } = await client.search('', {
+          scope: 'base',
+          filter: '(objectClass=*)',
+          attributes: ['supportedCapabilities'],
+        })
+
+        const raw = searchEntries[0]?.supportedCapabilities
+        const capabilities = Array.isArray(raw) ? raw : raw === undefined ? [] : [raw]
+
+        return capabilities.map(String).includes(LDAP_CAP_ACTIVE_DIRECTORY)
+      } catch {
+        return false
+      }
+    })()
+
+    return this.#inChainSupported
   }
 
   async #search(

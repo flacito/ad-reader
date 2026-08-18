@@ -1,0 +1,169 @@
+# ============================================================
+# Base Directory Structure - AD-style DIT
+# Domain: corp.adsim.local
+# Base DN: DC=corp,DC=adsim,DC=local
+# ============================================================
+
+# --- Standard AD Containers ---
+
+dn: CN=Users,DC=corp,DC=adsim,DC=local
+objectClass: container
+cn: Users
+description: Default container for user accounts
+whenCreated: 20230101000000Z
+whenChanged: 20230101000000Z
+instanceType: 4
+
+dn: CN=Computers,DC=corp,DC=adsim,DC=local
+objectClass: container
+cn: Computers
+description: Default container for computer accounts
+whenCreated: 20230101000000Z
+whenChanged: 20230101000000Z
+instanceType: 4
+
+dn: CN=Builtin,DC=corp,DC=adsim,DC=local
+objectClass: container
+cn: Builtin
+description: Builtin system container
+whenCreated: 20230101000000Z
+whenChanged: 20230101000000Z
+instanceType: 4
+
+dn: CN=Managed Service Accounts,DC=corp,DC=adsim,DC=local
+objectClass: container
+cn: Managed Service Accounts
+description: Default container for managed service accounts
+whenCreated: 20230101000000Z
+whenChanged: 20230101000000Z
+instanceType: 4
+
+# --- Organizational Units ---
+
+dn: OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: organizationalUnit
+objectClass: msADobject
+ou: Corp Users
+description: Corporate user accounts
+whenCreated: 20230101000000Z
+whenChanged: 20230101000000Z
+instanceType: 4
+
+dn: OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: organizationalUnit
+objectClass: msADobject
+ou: IT
+description: Information Technology department
+whenCreated: 20230101000000Z
+whenChanged: 20230101000000Z
+instanceType: 4
+
+dn: OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: organizationalUnit
+objectClass: msADobject
+ou: Engineering
+description: Software and Systems Engineering
+whenCreated: 20230101000000Z
+whenChanged: 20230101000000Z
+instanceType: 4
+
+dn: OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: organizationalUnit
+objectClass: msADobject
+ou: Security
+description: Information Security department
+whenCreated: 20230101000000Z
+whenChanged: 20230101000000Z
+instanceType: 4
+
+dn: OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: organizationalUnit
+objectClass: msADobject
+ou: Operations
+description: Business Operations
+whenCreated: 20230101000000Z
+whenChanged: 20230101000000Z
+instanceType: 4
+
+dn: OU=Executive,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: organizationalUnit
+objectClass: msADobject
+ou: Executive
+description: Executive Leadership
+whenCreated: 20230101000000Z
+whenChanged: 20230101000000Z
+instanceType: 4
+
+dn: OU=Service Accounts,DC=corp,DC=adsim,DC=local
+objectClass: organizationalUnit
+objectClass: msADobject
+ou: Service Accounts
+description: Service and application accounts
+whenCreated: 20230101000000Z
+whenChanged: 20230101000000Z
+instanceType: 4
+
+dn: OU=Groups,DC=corp,DC=adsim,DC=local
+objectClass: organizationalUnit
+objectClass: msADobject
+ou: Groups
+description: Security and distribution groups
+whenCreated: 20230101000000Z
+whenChanged: 20230101000000Z
+instanceType: 4
+
+# --- AD Administrator Account ---
+
+dn: CN=Administrator,CN=Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Administrator
+sn: Administrator
+displayName: Administrator
+sAMAccountName: Administrator
+sAMAccountType: 805306368
+userPrincipalName: Administrator@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+userPassword: P@ssw0rd!
+adminCount: 1
+whenCreated: 20230101000000Z
+whenChanged: 20250101000000Z
+pwdLastSet: 133500000000000000
+lastLogon: 133600000000000000
+logonCount: 9847
+accountExpires: 0
+lockoutTime: 0
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+
+# --- LDAP Bind Service Account ---
+# Dedicated account for applications to bind and search the directory
+
+dn: CN=svc-ldap-bind,CN=Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: svc-ldap-bind
+sn: Bind Service
+displayName: LDAP Bind Service Account
+sAMAccountName: svc-ldap-bind
+sAMAccountType: 805306368
+userPrincipalName: svc-ldap-bind@corp.adsim.local
+userAccountControl: 66048
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+userPassword: P@ssw0rd!
+description: Service account for LDAP directory search operations
+mail: svc-ldap-bind@corp.adsim.local
+whenCreated: 20230101000000Z
+whenChanged: 20250101000000Z

@@ -1,0 +1,39 @@
+services:
+  adsim:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: adsim-ldap
+    hostname: dc01.corp.adsim.local
+    ports:
+      - "${LDAP_PORT:-389}:389"
+      - "${LDAPS_PORT:-636}:636"
+    environment:
+      LDAP_ORGANISATION: "Corp Industries"
+      LDAP_DOMAIN: "corp.adsim.local"
+      LDAP_BASE_DN: "DC=corp,DC=adsim,DC=local"
+      LDAP_ADMIN_PASSWORD: "${LDAP_ADMIN_PASSWORD:-P@ssw0rd!}"
+      LDAP_CONFIG_PASSWORD: "${LDAP_CONFIG_PASSWORD:-C0nfig!}"
+      LDAP_RFC2307BIS_SCHEMA: "true"
+      LDAP_REMOVE_CONFIG_AFTER_SETUP: "false"
+      LDAP_TLS: "true"
+      LDAP_TLS_VERIFY_CLIENT: "try"
+      LDAP_TLS_CRT_FILENAME: "ldap.crt"
+      LDAP_TLS_KEY_FILENAME: "ldap.key"
+      LDAP_TLS_CA_CRT_FILENAME: "ca.crt"
+    volumes:
+      - ldap_data:/var/lib/ldap
+      - ldap_config:/etc/ldap/slapd.d
+    healthcheck:
+      test: ["CMD", "ldapsearch", "-x", "-H", "ldap://localhost", "-b", "", "-s", "base", "objectClass=*"]
+      interval: 10s
+      timeout: 5s
+      retries: 5
+      start_period: 30s
+    restart: unless-stopped
+
+volumes:
+  ldap_data:
+    driver: local
+  ldap_config:
+    driver: local

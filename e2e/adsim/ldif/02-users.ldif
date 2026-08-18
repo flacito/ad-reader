@@ -1,0 +1,2702 @@
+# ============================================================
+# User Accounts - 70 Movie Characters
+# Domain: corp.adsim.local
+# ============================================================
+
+dn: CN=Dade Murphy,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Dade Murphy
+sn: Murphy
+givenName: Dade
+displayName: Dade Murphy
+sAMAccountName: dmurphy
+sAMAccountType: 805306368
+userPrincipalName: dmurphy@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: dmurphy@corp.adsim.local
+telephoneNumber: +1-555-0101
+title: Senior Security Analyst
+department: Information Security
+company: Corp Industries
+description: Zero Cool / Crash Override
+userPassword: P@ssw0rd!
+whenCreated: 20230101120000Z
+whenChanged: 20250101093000Z
+pwdLastSet: 133500000000000000
+lastLogon: 133600000000000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 962
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:dmurphy@corp.adsim.local
+uSNCreated: 10001
+uSNChanged: 10501
+
+dn: CN=Kate Libby,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Kate Libby
+sn: Libby
+givenName: Kate
+displayName: Kate Libby
+sAMAccountName: klibby
+sAMAccountType: 805306368
+userPrincipalName: klibby@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: klibby@corp.adsim.local
+telephoneNumber: +1-555-0102
+title: Penetration Tester
+department: Information Security
+company: Corp Industries
+description: Acid Burn
+userPassword: P@ssw0rd!
+whenCreated: 20230202120000Z
+whenChanged: 20250201093000Z
+pwdLastSet: 133500000100000000
+lastLogon: 133600000050000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 254
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:klibby@corp.adsim.local
+uSNCreated: 10002
+uSNChanged: 10502
+
+dn: CN=Emmanuel Goldstein,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Emmanuel Goldstein
+sn: Goldstein
+givenName: Emmanuel
+displayName: Emmanuel Goldstein
+sAMAccountName: egoldstein
+sAMAccountType: 805306368
+userPrincipalName: egoldstein@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: egoldstein@corp.adsim.local
+telephoneNumber: +1-555-0103
+title: CISO
+department: Information Security
+company: Corp Industries
+description: Cereal Killer
+userPassword: P@ssw0rd!
+whenCreated: 20230303120000Z
+whenChanged: 20250301093000Z
+pwdLastSet: 133500000200000000
+lastLogon: 133600000100000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 2303
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:egoldstein@corp.adsim.local
+uSNCreated: 10003
+uSNChanged: 10503
+
+dn: CN=Ramon Sanchez,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Ramon Sanchez
+sn: Sanchez
+givenName: Ramon
+displayName: Ramon Sanchez
+sAMAccountName: rsanchez
+sAMAccountType: 805306368
+userPrincipalName: rsanchez@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: rsanchez@corp.adsim.local
+telephoneNumber: +1-555-0104
+title: Network Engineer
+department: Network Operations
+company: Corp Industries
+description: Phantom Phreak
+userPassword: P@ssw0rd!
+whenCreated: 20230404120000Z
+whenChanged: 20250401093000Z
+pwdLastSet: 133500000300000000
+lastLogon: 133600000150000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 2056
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:rsanchez@corp.adsim.local
+uSNCreated: 10004
+uSNChanged: 10504
+
+dn: CN=Paul Cook,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Paul Cook
+sn: Cook
+givenName: Paul
+displayName: Paul Cook
+sAMAccountName: pcook
+sAMAccountType: 805306368
+userPrincipalName: pcook@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: pcook@corp.adsim.local
+telephoneNumber: +1-555-0105
+title: Systems Architect
+department: Engineering
+company: Corp Industries
+description: Lord Nikon - photographic memory
+userPassword: P@ssw0rd!
+whenCreated: 20230505120000Z
+whenChanged: 20250501093000Z
+pwdLastSet: 133500000400000000
+lastLogon: 133600000200000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 1878
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:pcook@corp.adsim.local
+uSNCreated: 10005
+uSNChanged: 10505
+
+dn: CN=Joey Pardella,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Joey Pardella
+sn: Pardella
+givenName: Joey
+displayName: Joey Pardella
+sAMAccountName: jpardella
+sAMAccountType: 805306368
+userPrincipalName: jpardella@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: jpardella@corp.adsim.local
+telephoneNumber: +1-555-0106
+title: Junior Analyst
+department: IT Operations
+company: Corp Industries
+description: The new kid on the block
+userPassword: P@ssw0rd!
+whenCreated: 20230606120000Z
+whenChanged: 20250601093000Z
+pwdLastSet: 133500000500000000
+lastLogon: 133600000250000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 1193
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:jpardella@corp.adsim.local
+uSNCreated: 10006
+uSNChanged: 10506
+
+dn: CN=Eugene Belford,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Eugene Belford
+sn: Belford
+givenName: Eugene
+displayName: Eugene Belford
+sAMAccountName: ebelford
+sAMAccountType: 805306368
+userPrincipalName: ebelford@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: ebelford@corp.adsim.local
+telephoneNumber: +1-555-0107
+title: VP of Security
+department: Information Security
+company: Corp Industries
+description: The Plague - former black hat
+userPassword: P@ssw0rd!
+whenCreated: 20230707120000Z
+whenChanged: 20250701093000Z
+pwdLastSet: 133500000600000000
+lastLogon: 133600000300000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 889
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:ebelford@corp.adsim.local
+uSNCreated: 10007
+uSNChanged: 10507
+
+dn: CN=Thomas Anderson,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Thomas Anderson
+sn: Anderson
+givenName: Thomas
+displayName: Thomas Anderson
+sAMAccountName: tanderson
+sAMAccountType: 805306368
+userPrincipalName: tanderson@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: tanderson@corp.adsim.local
+telephoneNumber: +1-555-0201
+title: Senior Developer
+department: Software Engineering
+company: Corp Industries
+description: Neo - The One
+userPassword: P@ssw0rd!
+whenCreated: 20230808120000Z
+whenChanged: 20250801093000Z
+pwdLastSet: 133500000700000000
+lastLogon: 133600000350000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 4517
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:tanderson@corp.adsim.local
+uSNCreated: 10008
+uSNChanged: 10508
+
+dn: CN=Trinity,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Trinity
+sn: Trinity
+givenName: Trinity
+displayName: Trinity
+sAMAccountName: trinity
+sAMAccountType: 805306368
+userPrincipalName: trinity@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: trinity@corp.adsim.local
+telephoneNumber: +1-555-0202
+title: Security Operations Lead
+department: Security Operations
+company: Corp Industries
+description: Elite hacker and field operative
+userPassword: P@ssw0rd!
+whenCreated: 20230909120000Z
+whenChanged: 20250901093000Z
+pwdLastSet: 133500000800000000
+lastLogon: 133600000400000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 762
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:trinity@corp.adsim.local
+uSNCreated: 10009
+uSNChanged: 10509
+
+dn: CN=Morpheus,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Morpheus
+sn: Morpheus
+givenName: Morpheus
+displayName: Morpheus
+sAMAccountName: morpheus
+sAMAccountType: 805306368
+userPrincipalName: morpheus@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: morpheus@corp.adsim.local
+telephoneNumber: +1-555-0203
+title: Director of Operations
+department: Operations
+company: Corp Industries
+description: Captain of the Nebuchadnezzar
+userPassword: P@ssw0rd!
+whenCreated: 20231010120000Z
+whenChanged: 20251001093000Z
+pwdLastSet: 133500000900000000
+lastLogon: 133600000450000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 4887
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:morpheus@corp.adsim.local
+uSNCreated: 10010
+uSNChanged: 10510
+
+dn: CN=Agent Smith,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Agent Smith
+sn: Smith
+givenName: Agent
+displayName: Agent Smith
+sAMAccountName: asmith
+sAMAccountType: 805306368
+userPrincipalName: asmith@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: asmith@corp.adsim.local
+telephoneNumber: +1-555-0204
+title: Compliance Officer
+department: Compliance
+company: Corp Industries
+description: Systematic threat elimination
+userPassword: P@ssw0rd!
+whenCreated: 20231111120000Z
+whenChanged: 20251101093000Z
+pwdLastSet: 133500001000000000
+lastLogon: 133600000500000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 3506
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:asmith@corp.adsim.local
+uSNCreated: 10011
+uSNChanged: 10511
+
+dn: CN=Cypher Reagan,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Cypher Reagan
+sn: Reagan
+givenName: Cypher
+displayName: Cypher Reagan
+sAMAccountName: creagan
+sAMAccountType: 805306368
+userPrincipalName: creagan@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: creagan@corp.adsim.local
+telephoneNumber: +1-555-0205
+title: Operations Analyst
+department: Operations
+company: Corp Industries
+description: Ignorance is bliss
+userPassword: P@ssw0rd!
+whenCreated: 20231212120000Z
+whenChanged: 20251201093000Z
+pwdLastSet: 133500001100000000
+lastLogon: 133600000550000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 310
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:creagan@corp.adsim.local
+uSNCreated: 10012
+uSNChanged: 10512
+
+dn: CN=Tank,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Tank
+sn: Tank
+givenName: Tank
+displayName: Tank
+sAMAccountName: tank
+sAMAccountType: 805306368
+userPrincipalName: tank@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: tank@corp.adsim.local
+telephoneNumber: +1-555-0206
+title: Systems Operator
+department: Operations
+company: Corp Industries
+description: Operator - born in Zion
+userPassword: P@ssw0rd!
+whenCreated: 20230113120000Z
+whenChanged: 20250101093000Z
+pwdLastSet: 133500001200000000
+lastLogon: 133600000600000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 294
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:tank@corp.adsim.local
+uSNCreated: 10013
+uSNChanged: 10513
+
+dn: CN=Dozer,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Dozer
+sn: Dozer
+givenName: Dozer
+displayName: Dozer
+sAMAccountName: dozer
+sAMAccountType: 805306368
+userPrincipalName: dozer@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: dozer@corp.adsim.local
+telephoneNumber: +1-555-0207
+title: Infrastructure Engineer
+department: Operations
+company: Corp Industries
+description: Tank's brother - born free
+userPassword: P@ssw0rd!
+whenCreated: 20230214120000Z
+whenChanged: 20250201093000Z
+pwdLastSet: 133500001300000000
+lastLogon: 133600000650000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 817
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:dozer@corp.adsim.local
+uSNCreated: 10014
+uSNChanged: 10514
+
+dn: CN=Switch,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Switch
+sn: Switch
+givenName: Switch
+displayName: Switch
+sAMAccountName: switch
+sAMAccountType: 805306368
+userPrincipalName: switch@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: switch@corp.adsim.local
+telephoneNumber: +1-555-0208
+title: Access Control Specialist
+department: Security Operations
+company: Corp Industries
+description: Not like this
+userPassword: P@ssw0rd!
+whenCreated: 20230315120000Z
+whenChanged: 20250301093000Z
+pwdLastSet: 133500001400000000
+lastLogon: 133600000700000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 1841
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:switch@corp.adsim.local
+uSNCreated: 10015
+uSNChanged: 10515
+
+dn: CN=Apoc,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Apoc
+sn: Apoc
+givenName: Apoc
+displayName: Apoc
+sAMAccountName: apoc
+sAMAccountType: 805306368
+userPrincipalName: apoc@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: apoc@corp.adsim.local
+telephoneNumber: +1-555-0209
+title: Backend Developer
+department: Software Engineering
+company: Corp Industries
+description: Crew of the Nebuchadnezzar
+userPassword: P@ssw0rd!
+whenCreated: 20230416120000Z
+whenChanged: 20250401093000Z
+pwdLastSet: 133500001500000000
+lastLogon: 133600000750000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 1955
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:apoc@corp.adsim.local
+uSNCreated: 10016
+uSNChanged: 10516
+
+dn: CN=Mouse,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Mouse
+sn: Mouse
+givenName: Mouse
+displayName: Mouse
+sAMAccountName: mouse
+sAMAccountType: 805306368
+userPrincipalName: mouse@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: mouse@corp.adsim.local
+telephoneNumber: +1-555-0210
+title: Junior Developer
+department: Software Engineering
+company: Corp Industries
+description: Programmer and digital artist
+userPassword: P@ssw0rd!
+whenCreated: 20230517120000Z
+whenChanged: 20250501093000Z
+pwdLastSet: 133500001600000000
+lastLogon: 133600000800000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 4189
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:mouse@corp.adsim.local
+uSNCreated: 10017
+uSNChanged: 10517
+
+dn: CN=Rick Deckard,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Rick Deckard
+sn: Deckard
+givenName: Rick
+displayName: Rick Deckard
+sAMAccountName: rdeckard
+sAMAccountType: 805306368
+userPrincipalName: rdeckard@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: rdeckard@corp.adsim.local
+telephoneNumber: +1-555-0301
+title: Senior Investigator
+department: Internal Investigations
+company: Corp Industries
+description: Blade Runner Unit - retired
+userPassword: P@ssw0rd!
+whenCreated: 20230618120000Z
+whenChanged: 20250601093000Z
+pwdLastSet: 133500001700000000
+lastLogon: 133600000850000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 4981
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:rdeckard@corp.adsim.local
+uSNCreated: 10018
+uSNChanged: 10518
+
+dn: CN=Roy Batty,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Roy Batty
+sn: Batty
+givenName: Roy
+displayName: Roy Batty
+sAMAccountName: rbatty
+sAMAccountType: 805306368
+userPrincipalName: rbatty@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: rbatty@corp.adsim.local
+telephoneNumber: +1-555-0302
+title: Field Operations Lead
+department: Operations
+company: Corp Industries
+description: Nexus-6 combat model - tears in rain
+userPassword: P@ssw0rd!
+whenCreated: 20230719120000Z
+whenChanged: 20250701093000Z
+pwdLastSet: 133500001800000000
+lastLogon: 133600000900000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 267
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:rbatty@corp.adsim.local
+uSNCreated: 10019
+uSNChanged: 10519
+
+dn: CN=Rachael Tyrell,OU=Executive,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Rachael Tyrell
+sn: Tyrell
+givenName: Rachael
+displayName: Rachael Tyrell
+sAMAccountName: rtyrell
+sAMAccountType: 805306368
+userPrincipalName: rtyrell@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: rtyrell@corp.adsim.local
+telephoneNumber: +1-555-0303
+title: Executive Assistant
+department: Executive Office
+company: Corp Industries
+description: More human than human
+userPassword: P@ssw0rd!
+whenCreated: 20230820120000Z
+whenChanged: 20250801093000Z
+pwdLastSet: 133500001900000000
+lastLogon: 133600000950000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 4647
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:rtyrell@corp.adsim.local
+uSNCreated: 10020
+uSNChanged: 10520
+
+dn: CN=Pris Stratton,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Pris Stratton
+sn: Stratton
+givenName: Pris
+displayName: Pris Stratton
+sAMAccountName: pstratton
+sAMAccountType: 805306368
+userPrincipalName: pstratton@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: pstratton@corp.adsim.local
+telephoneNumber: +1-555-0304
+title: Physical Security Specialist
+department: Facilities
+company: Corp Industries
+description: Basic pleasure model
+userPassword: P@ssw0rd!
+whenCreated: 20230921120000Z
+whenChanged: 20250901093000Z
+pwdLastSet: 133500002000000000
+lastLogon: 133600001000000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 1678
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:pstratton@corp.adsim.local
+uSNCreated: 10021
+uSNChanged: 10521
+
+dn: CN=Leon Kowalski,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Leon Kowalski
+sn: Kowalski
+givenName: Leon
+displayName: Leon Kowalski
+sAMAccountName: lkowalski
+sAMAccountType: 805306368
+userPrincipalName: lkowalski@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: lkowalski@corp.adsim.local
+telephoneNumber: +1-555-0305
+title: Warehouse Supervisor
+department: Logistics
+company: Corp Industries
+description: Let me tell you about my mother
+userPassword: P@ssw0rd!
+whenCreated: 20231022120000Z
+whenChanged: 20251001093000Z
+pwdLastSet: 133500002100000000
+lastLogon: 133600001050000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 4514
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:lkowalski@corp.adsim.local
+uSNCreated: 10022
+uSNChanged: 10522
+
+dn: CN=Eldon Tyrell,OU=Executive,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Eldon Tyrell
+sn: Tyrell
+givenName: Eldon
+displayName: Eldon Tyrell
+sAMAccountName: etyrell
+sAMAccountType: 805306368
+userPrincipalName: etyrell@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: etyrell@corp.adsim.local
+telephoneNumber: +1-555-0306
+title: CEO
+department: Executive Office
+company: Corp Industries
+description: The light that burns twice as bright
+userPassword: P@ssw0rd!
+whenCreated: 20231123120000Z
+whenChanged: 20251101093000Z
+pwdLastSet: 133500002200000000
+lastLogon: 133600001100000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 3486
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:etyrell@corp.adsim.local
+uSNCreated: 10023
+uSNChanged: 10523
+
+dn: CN=Gaff,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Gaff
+sn: Gaff
+givenName: Gaff
+displayName: Gaff
+sAMAccountName: gaff
+sAMAccountType: 805306368
+userPrincipalName: gaff@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: gaff@corp.adsim.local
+telephoneNumber: +1-555-0307
+title: Security Analyst
+department: Internal Investigations
+company: Corp Industries
+description: Origami specialist
+userPassword: P@ssw0rd!
+whenCreated: 20231224120000Z
+whenChanged: 20251201093000Z
+pwdLastSet: 133500002300000000
+lastLogon: 133600001150000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 1855
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:gaff@corp.adsim.local
+uSNCreated: 10024
+uSNChanged: 10524
+
+dn: CN=Kevin Flynn,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Kevin Flynn
+sn: Flynn
+givenName: Kevin
+displayName: Kevin Flynn
+sAMAccountName: kflynn
+sAMAccountType: 805306368
+userPrincipalName: kflynn@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: kflynn@corp.adsim.local
+telephoneNumber: +1-555-0401
+title: Chief Technology Officer
+department: Engineering
+company: Corp Industries
+description: The Creator - master of the Grid
+userPassword: P@ssw0rd!
+whenCreated: 20230125120000Z
+whenChanged: 20250101093000Z
+pwdLastSet: 133500002400000000
+lastLogon: 133600001200000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 3729
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:kflynn@corp.adsim.local
+uSNCreated: 10025
+uSNChanged: 10525
+
+dn: CN=Alan Bradley,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Alan Bradley
+sn: Bradley
+givenName: Alan
+displayName: Alan Bradley
+sAMAccountName: abradley
+sAMAccountType: 805306368
+userPrincipalName: abradley@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: abradley@corp.adsim.local
+telephoneNumber: +1-555-0402
+title: Principal Engineer
+department: Engineering
+company: Corp Industries
+description: Creator of Tron
+userPassword: P@ssw0rd!
+whenCreated: 20230226120000Z
+whenChanged: 20250201093000Z
+pwdLastSet: 133500002500000000
+lastLogon: 133600001250000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 4877
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:abradley@corp.adsim.local
+uSNCreated: 10026
+uSNChanged: 10526
+
+dn: CN=Ed Dillinger,OU=Executive,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Ed Dillinger
+sn: Dillinger
+givenName: Ed
+displayName: Ed Dillinger
+sAMAccountName: edillinger
+sAMAccountType: 805306368
+userPrincipalName: edillinger@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: edillinger@corp.adsim.local
+telephoneNumber: +1-555-0403
+title: SVP of Technology
+department: Executive Office
+company: Corp Industries
+description: Master Control - corporate climber
+userPassword: P@ssw0rd!
+whenCreated: 20230327120000Z
+whenChanged: 20250301093000Z
+pwdLastSet: 133500002600000000
+lastLogon: 133600001300000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 2328
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:edillinger@corp.adsim.local
+uSNCreated: 10027
+uSNChanged: 10527
+
+dn: CN=Lora Baines,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Lora Baines
+sn: Baines
+givenName: Lora
+displayName: Lora Baines
+sAMAccountName: lbaines
+sAMAccountType: 805306368
+userPrincipalName: lbaines@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: lbaines@corp.adsim.local
+telephoneNumber: +1-555-0404
+title: Research Scientist
+department: R&D
+company: Corp Industries
+description: Laser digitization researcher
+userPassword: P@ssw0rd!
+whenCreated: 20230428120000Z
+whenChanged: 20250401093000Z
+pwdLastSet: 133500002700000000
+lastLogon: 133600001350000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 103
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:lbaines@corp.adsim.local
+uSNCreated: 10028
+uSNChanged: 10528
+
+dn: CN=Ram,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Ram
+sn: Ram
+givenName: Ram
+displayName: Ram
+sAMAccountName: ram
+sAMAccountType: 805306368
+userPrincipalName: ram@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: ram@corp.adsim.local
+telephoneNumber: +1-555-0405
+title: Actuarial Analyst
+department: Finance
+company: Corp Industries
+description: Insurance program - good with numbers
+userPassword: P@ssw0rd!
+whenCreated: 20230501120000Z
+whenChanged: 20250501093000Z
+pwdLastSet: 133500002800000000
+lastLogon: 133600001400000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 1357
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:ram@corp.adsim.local
+uSNCreated: 10029
+uSNChanged: 10529
+
+dn: CN=Clu,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Clu
+sn: Clu
+givenName: Clu
+displayName: Clu
+sAMAccountName: clu
+sAMAccountType: 805306368
+userPrincipalName: clu@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: clu@corp.adsim.local
+telephoneNumber: +1-555-0406
+title: DevOps Engineer
+department: Engineering
+company: Corp Industries
+description: Codified Likeness Utility
+userPassword: P@ssw0rd!
+whenCreated: 20230602120000Z
+whenChanged: 20250601093000Z
+pwdLastSet: 133500002900000000
+lastLogon: 133600001450000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 3512
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:clu@corp.adsim.local
+uSNCreated: 10030
+uSNChanged: 10530
+
+dn: CN=David Lightman,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: David Lightman
+sn: Lightman
+givenName: David
+displayName: David Lightman
+sAMAccountName: dlightman
+sAMAccountType: 805306368
+userPrincipalName: dlightman@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: dlightman@corp.adsim.local
+telephoneNumber: +1-555-0501
+title: IT Specialist
+department: IT Operations
+company: Corp Industries
+description: Shall we play a game?
+userPassword: P@ssw0rd!
+whenCreated: 20230703120000Z
+whenChanged: 20250701093000Z
+pwdLastSet: 133500003000000000
+lastLogon: 133600001500000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 2837
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:dlightman@corp.adsim.local
+uSNCreated: 10031
+uSNChanged: 10531
+
+dn: CN=Jennifer Mack,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Jennifer Mack
+sn: Mack
+givenName: Jennifer
+displayName: Jennifer Mack
+sAMAccountName: jmack
+sAMAccountType: 805306368
+userPrincipalName: jmack@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: jmack@corp.adsim.local
+telephoneNumber: +1-555-0502
+title: Project Coordinator
+department: Operations
+company: Corp Industries
+description: Voice of reason
+userPassword: P@ssw0rd!
+whenCreated: 20230804120000Z
+whenChanged: 20250801093000Z
+pwdLastSet: 133500003100000000
+lastLogon: 133600001550000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 2326
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:jmack@corp.adsim.local
+uSNCreated: 10032
+uSNChanged: 10532
+
+dn: CN=Stephen Falken,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Stephen Falken
+sn: Falken
+givenName: Stephen
+displayName: Stephen Falken
+sAMAccountName: sfalken
+sAMAccountType: 805306368
+userPrincipalName: sfalken@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: sfalken@corp.adsim.local
+telephoneNumber: +1-555-0503
+title: Distinguished Engineer
+department: R&D
+company: Corp Industries
+description: Creator of WOPR - the only winning move
+userPassword: P@ssw0rd!
+whenCreated: 20230905120000Z
+whenChanged: 20250901093000Z
+pwdLastSet: 133500003200000000
+lastLogon: 133600001600000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 1323
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:sfalken@corp.adsim.local
+uSNCreated: 10033
+uSNChanged: 10533
+
+dn: CN=John McKittrick,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: John McKittrick
+sn: McKittrick
+givenName: John
+displayName: John McKittrick
+sAMAccountName: mckittrick
+sAMAccountType: 805306368
+userPrincipalName: mckittrick@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: mckittrick@corp.adsim.local
+telephoneNumber: +1-555-0504
+title: Security Director
+department: Security Operations
+company: Corp Industries
+description: NORAD systems director
+userPassword: P@ssw0rd!
+whenCreated: 20231006120000Z
+whenChanged: 20251001093000Z
+pwdLastSet: 133500003300000000
+lastLogon: 133600001650000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 1813
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:mckittrick@corp.adsim.local
+uSNCreated: 10034
+uSNChanged: 10534
+
+dn: CN=Martin Bishop,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Martin Bishop
+sn: Bishop
+givenName: Martin
+displayName: Martin Bishop
+sAMAccountName: mbishop
+sAMAccountType: 805306368
+userPrincipalName: mbishop@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: mbishop@corp.adsim.local
+telephoneNumber: +1-555-0601
+title: Director of Red Team
+department: Information Security
+company: Corp Industries
+description: Too many secrets
+userPassword: P@ssw0rd!
+whenCreated: 20231107120000Z
+whenChanged: 20251101093000Z
+pwdLastSet: 133500003400000000
+lastLogon: 133600001700000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 2807
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:mbishop@corp.adsim.local
+uSNCreated: 10035
+uSNChanged: 10535
+
+dn: CN=Cosmo,OU=Executive,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Cosmo
+sn: Cosmo
+givenName: Cosmo
+displayName: Cosmo
+sAMAccountName: cosmo
+sAMAccountType: 805306368
+userPrincipalName: cosmo@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: cosmo@corp.adsim.local
+telephoneNumber: +1-555-0602
+title: Chief Strategy Officer
+department: Executive Office
+company: Corp Industries
+description: The world is not run by weapons anymore
+userPassword: P@ssw0rd!
+whenCreated: 20231208120000Z
+whenChanged: 20251201093000Z
+pwdLastSet: 133500003500000000
+lastLogon: 133600001750000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 887
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:cosmo@corp.adsim.local
+uSNCreated: 10036
+uSNChanged: 10536
+
+dn: CN=Darren Roskow,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Darren Roskow
+sn: Roskow
+givenName: Darren
+displayName: Darren Roskow
+sAMAccountName: droskow
+sAMAccountType: 805306368
+userPrincipalName: droskow@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: droskow@corp.adsim.local
+telephoneNumber: +1-555-0603
+title: Hardware Specialist
+department: IT Operations
+company: Corp Industries
+description: Mother - conspiracy theorist
+userPassword: P@ssw0rd!
+whenCreated: 20230109120000Z
+whenChanged: 20250101093000Z
+pwdLastSet: 133500003600000000
+lastLogon: 133600001800000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 809
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:droskow@corp.adsim.local
+uSNCreated: 10037
+uSNChanged: 10537
+
+dn: CN=Carl Arbogast,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Carl Arbogast
+sn: Arbogast
+givenName: Carl
+displayName: Carl Arbogast
+sAMAccountName: carbogast
+sAMAccountType: 805306368
+userPrincipalName: carbogast@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: carbogast@corp.adsim.local
+telephoneNumber: +1-555-0604
+title: Systems Administrator
+department: IT Operations
+company: Corp Industries
+description: The young prodigy
+userPassword: P@ssw0rd!
+whenCreated: 20230210120000Z
+whenChanged: 20250201093000Z
+pwdLastSet: 133500003700000000
+lastLogon: 133600001850000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 3162
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:carbogast@corp.adsim.local
+uSNCreated: 10038
+uSNChanged: 10538
+
+dn: CN=Donald Crease,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Donald Crease
+sn: Crease
+givenName: Donald
+displayName: Donald Crease
+sAMAccountName: dcrease
+sAMAccountType: 805306368
+userPrincipalName: dcrease@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: dcrease@corp.adsim.local
+telephoneNumber: +1-555-0605
+title: VP of Investigations
+department: Security Operations
+company: Corp Industries
+description: Former CIA
+userPassword: P@ssw0rd!
+whenCreated: 20230311120000Z
+whenChanged: 20250301093000Z
+pwdLastSet: 133500003800000000
+lastLogon: 133600001900000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 842
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:dcrease@corp.adsim.local
+uSNCreated: 10039
+uSNChanged: 10539
+
+dn: CN=Whistler,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Whistler
+sn: Whistler
+givenName: Whistler
+displayName: Whistler
+sAMAccountName: whistler
+sAMAccountType: 805306368
+userPrincipalName: whistler@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: whistler@corp.adsim.local
+telephoneNumber: +1-555-0606
+title: Audio Engineer
+department: Operations
+company: Corp Industries
+description: Blind phone phreaker
+userPassword: P@ssw0rd!
+whenCreated: 20230412120000Z
+whenChanged: 20250401093000Z
+pwdLastSet: 133500003900000000
+lastLogon: 133600001950000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 2990
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:whistler@corp.adsim.local
+uSNCreated: 10040
+uSNChanged: 10540
+
+dn: CN=Emmett Fitz-Hume,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Emmett Fitz-Hume
+sn: Fitz-Hume
+givenName: Emmett
+displayName: Emmett Fitz-Hume
+sAMAccountName: efitzhume
+sAMAccountType: 805306368
+userPrincipalName: efitzhume@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: efitzhume@corp.adsim.local
+telephoneNumber: +1-555-0701
+title: Field Agent
+department: Operations
+company: Corp Industries
+description: Doctor... Doctor... Doctor
+userPassword: P@ssw0rd!
+whenCreated: 20230513120000Z
+whenChanged: 20250501093000Z
+pwdLastSet: 133500004000000000
+lastLogon: 133600002000000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 2867
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:efitzhume@corp.adsim.local
+uSNCreated: 10041
+uSNChanged: 10541
+
+dn: CN=Austin Millbarge,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Austin Millbarge
+sn: Millbarge
+givenName: Austin
+displayName: Austin Millbarge
+sAMAccountName: amillbarge
+sAMAccountType: 805306368
+userPrincipalName: amillbarge@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: amillbarge@corp.adsim.local
+telephoneNumber: +1-555-0702
+title: Cryptanalyst
+department: Intelligence
+company: Corp Industries
+description: Code breaker extraordinaire
+userPassword: P@ssw0rd!
+whenCreated: 20230614120000Z
+whenChanged: 20250601093000Z
+pwdLastSet: 133500004100000000
+lastLogon: 133600002050000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 4995
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:amillbarge@corp.adsim.local
+uSNCreated: 10042
+uSNChanged: 10542
+
+dn: CN=Karen Boyer,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Karen Boyer
+sn: Boyer
+givenName: Karen
+displayName: Karen Boyer
+sAMAccountName: kboyer
+sAMAccountType: 805306368
+userPrincipalName: kboyer@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: kboyer@corp.adsim.local
+telephoneNumber: +1-555-0703
+title: Weapons Systems Engineer
+department: R&D
+company: Corp Industries
+description: GLG-20 operative
+userPassword: P@ssw0rd!
+whenCreated: 20230715120000Z
+whenChanged: 20250701093000Z
+pwdLastSet: 133500004200000000
+lastLogon: 133600002100000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 2216
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:kboyer@corp.adsim.local
+uSNCreated: 10043
+uSNChanged: 10543
+
+dn: CN=Ruby,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Ruby
+sn: Ruby
+givenName: Ruby
+displayName: Ruby
+sAMAccountName: ruby
+sAMAccountType: 805306368
+userPrincipalName: ruby@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: ruby@corp.adsim.local
+telephoneNumber: +1-555-0704
+title: Emergency Medical Tech
+department: Operations
+company: Corp Industries
+description: Field medic - Ace Tomato Company
+userPassword: P@ssw0rd!
+whenCreated: 20230816120000Z
+whenChanged: 20250801093000Z
+pwdLastSet: 133500004300000000
+lastLogon: 133600002150000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 405
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:ruby@corp.adsim.local
+uSNCreated: 10044
+uSNChanged: 10544
+
+dn: CN=Clark Griswold,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Clark Griswold
+sn: Griswold
+givenName: Clark
+displayName: Clark Griswold
+sAMAccountName: cgriswold
+sAMAccountType: 805306368
+userPrincipalName: cgriswold@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: cgriswold@corp.adsim.local
+telephoneNumber: +1-555-0801
+title: Food Additive Designer
+department: Product Engineering
+company: Corp Industries
+description: Sparky - quest for fun
+userPassword: P@ssw0rd!
+whenCreated: 20230917120000Z
+whenChanged: 20250901093000Z
+pwdLastSet: 133500004400000000
+lastLogon: 133600002200000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 3813
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:cgriswold@corp.adsim.local
+uSNCreated: 10045
+uSNChanged: 10545
+
+dn: CN=Ellen Griswold,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Ellen Griswold
+sn: Griswold
+givenName: Ellen
+displayName: Ellen Griswold
+sAMAccountName: egriswold
+sAMAccountType: 805306368
+userPrincipalName: egriswold@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: egriswold@corp.adsim.local
+telephoneNumber: +1-555-0802
+title: Office Manager
+department: Administration
+company: Corp Industries
+description: The patient wife
+userPassword: P@ssw0rd!
+whenCreated: 20231018120000Z
+whenChanged: 20251001093000Z
+pwdLastSet: 133500004500000000
+lastLogon: 133600002250000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 4442
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:egriswold@corp.adsim.local
+uSNCreated: 10046
+uSNChanged: 10546
+
+dn: CN=Rusty Griswold,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Rusty Griswold
+sn: Griswold
+givenName: Rusty
+displayName: Rusty Griswold
+sAMAccountName: rgriswold
+sAMAccountType: 805306368
+userPrincipalName: rgriswold@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: rgriswold@corp.adsim.local
+telephoneNumber: +1-555-0803
+title: IT Intern
+department: IT Operations
+company: Corp Industries
+description: The adventurous son
+userPassword: P@ssw0rd!
+whenCreated: 20231119120000Z
+whenChanged: 20251101093000Z
+pwdLastSet: 133500004600000000
+lastLogon: 133600002300000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 1072
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:rgriswold@corp.adsim.local
+uSNCreated: 10047
+uSNChanged: 10547
+
+dn: CN=Audrey Griswold,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Audrey Griswold
+sn: Griswold
+givenName: Audrey
+displayName: Audrey Griswold
+sAMAccountName: agriswold
+sAMAccountType: 805306368
+userPrincipalName: agriswold@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: agriswold@corp.adsim.local
+telephoneNumber: +1-555-0804
+title: Communications Coordinator
+department: Marketing
+company: Corp Industries
+description: The eye-rolling daughter
+userPassword: P@ssw0rd!
+whenCreated: 20231220120000Z
+whenChanged: 20251201093000Z
+pwdLastSet: 133500004700000000
+lastLogon: 133600002350000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 3150
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:agriswold@corp.adsim.local
+uSNCreated: 10048
+uSNChanged: 10548
+
+dn: CN=Eddie Johnson,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Eddie Johnson
+sn: Johnson
+givenName: Eddie
+displayName: Eddie Johnson
+sAMAccountName: ejohnson
+sAMAccountType: 805306368
+userPrincipalName: ejohnson@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: ejohnson@corp.adsim.local
+telephoneNumber: +1-555-0805
+title: Facilities Technician
+department: Facilities
+company: Corp Industries
+description: Cousin Eddie - shitter was full
+userPassword: P@ssw0rd!
+whenCreated: 20230121120000Z
+whenChanged: 20250101093000Z
+pwdLastSet: 133500004800000000
+lastLogon: 133600002400000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 695
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:ejohnson@corp.adsim.local
+uSNCreated: 10049
+uSNChanged: 10549
+
+dn: CN=Aunt Edna,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Aunt Edna
+sn: Edna
+givenName: Aunt
+displayName: Aunt Edna
+sAMAccountName: aedna
+sAMAccountType: 805306368
+userPrincipalName: aedna@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: aedna@corp.adsim.local
+telephoneNumber: +1-555-0806
+title: Records Clerk
+department: Administration
+company: Corp Industries
+description: The reluctant passenger
+userPassword: P@ssw0rd!
+whenCreated: 20230222120000Z
+whenChanged: 20250201093000Z
+pwdLastSet: 133500004900000000
+lastLogon: 133600002450000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 4572
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:aedna@corp.adsim.local
+uSNCreated: 10050
+uSNChanged: 10550
+
+dn: CN=John Blutarsky,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: John Blutarsky
+sn: Blutarsky
+givenName: John
+displayName: John Blutarsky
+sAMAccountName: jblutarsky
+sAMAccountType: 805306368
+userPrincipalName: jblutarsky@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: jblutarsky@corp.adsim.local
+telephoneNumber: +1-555-0901
+title: Morale Officer
+department: Employee Relations
+company: Corp Industries
+description: Bluto - zero point zero GPA
+userPassword: P@ssw0rd!
+whenCreated: 20230323120000Z
+whenChanged: 20250301093000Z
+pwdLastSet: 133500005000000000
+lastLogon: 133600002500000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 2451
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:jblutarsky@corp.adsim.local
+uSNCreated: 10051
+uSNChanged: 10551
+
+dn: CN=Eric Stratton,OU=Executive,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Eric Stratton
+sn: Stratton
+givenName: Eric
+displayName: Eric Stratton
+sAMAccountName: estratton
+sAMAccountType: 805306368
+userPrincipalName: estratton@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: estratton@corp.adsim.local
+telephoneNumber: +1-555-0902
+title: VP of Business Development
+department: Business Development
+company: Corp Industries
+description: Otter - rush chairman
+userPassword: P@ssw0rd!
+whenCreated: 20230424120000Z
+whenChanged: 20250401093000Z
+pwdLastSet: 133500005100000000
+lastLogon: 133600002550000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 3012
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:estratton@corp.adsim.local
+uSNCreated: 10052
+uSNChanged: 10552
+
+dn: CN=Larry Kroger,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Larry Kroger
+sn: Kroger
+givenName: Larry
+displayName: Larry Kroger
+sAMAccountName: lkroger
+sAMAccountType: 805306368
+userPrincipalName: lkroger@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: lkroger@corp.adsim.local
+telephoneNumber: +1-555-0903
+title: Junior Systems Admin
+department: IT Operations
+company: Corp Industries
+description: Pinto - the pledge
+userPassword: P@ssw0rd!
+whenCreated: 20230525120000Z
+whenChanged: 20250501093000Z
+pwdLastSet: 133500005200000000
+lastLogon: 133600002600000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 4779
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:lkroger@corp.adsim.local
+uSNCreated: 10053
+uSNChanged: 10553
+
+dn: CN=Kent Dorfman,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Kent Dorfman
+sn: Dorfman
+givenName: Kent
+displayName: Kent Dorfman
+sAMAccountName: kdorfman
+sAMAccountType: 805306368
+userPrincipalName: kdorfman@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: kdorfman@corp.adsim.local
+telephoneNumber: +1-555-0904
+title: Administrative Assistant
+department: Administration
+company: Corp Industries
+description: Flounder - legacy pledge
+userPassword: P@ssw0rd!
+whenCreated: 20230626120000Z
+whenChanged: 20250601093000Z
+pwdLastSet: 133500005300000000
+lastLogon: 133600002650000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 1625
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:kdorfman@corp.adsim.local
+uSNCreated: 10054
+uSNChanged: 10554
+
+dn: CN=Daniel Day,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Daniel Day
+sn: Day
+givenName: Daniel
+displayName: Daniel Day
+sAMAccountName: dday
+sAMAccountType: 805306368
+userPrincipalName: dday@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: dday@corp.adsim.local
+telephoneNumber: +1-555-0905
+title: Mechanical Engineer
+department: Facilities Engineering
+company: Corp Industries
+description: D-Day - motorcycle enthusiast
+userPassword: P@ssw0rd!
+whenCreated: 20230727120000Z
+whenChanged: 20250701093000Z
+pwdLastSet: 133500005400000000
+lastLogon: 133600002700000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 619
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:dday@corp.adsim.local
+uSNCreated: 10055
+uSNChanged: 10555
+
+dn: CN=Robert Hoover,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Robert Hoover
+sn: Hoover
+givenName: Robert
+displayName: Robert Hoover
+sAMAccountName: rhoover
+sAMAccountType: 805306368
+userPrincipalName: rhoover@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: rhoover@corp.adsim.local
+telephoneNumber: +1-555-0906
+title: Chapter President
+department: Operations
+company: Corp Industries
+description: Hoover - the responsible one
+userPassword: P@ssw0rd!
+whenCreated: 20230828120000Z
+whenChanged: 20250801093000Z
+pwdLastSet: 133500005500000000
+lastLogon: 133600002750000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 425
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:rhoover@corp.adsim.local
+uSNCreated: 10056
+uSNChanged: 10556
+
+dn: CN=Vernon Wormer,OU=Executive,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Vernon Wormer
+sn: Wormer
+givenName: Vernon
+displayName: Vernon Wormer
+sAMAccountName: vwormer
+sAMAccountType: 805306368
+userPrincipalName: vwormer@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: vwormer@corp.adsim.local
+telephoneNumber: +1-555-0907
+title: VP of Compliance
+department: Compliance
+company: Corp Industries
+description: Dean Wormer - double secret probation
+userPassword: P@ssw0rd!
+whenCreated: 20230901120000Z
+whenChanged: 20250901093000Z
+pwdLastSet: 133500005600000000
+lastLogon: 133600002800000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 1916
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:vwormer@corp.adsim.local
+uSNCreated: 10057
+uSNChanged: 10557
+
+dn: CN=Doug Neidermeyer,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Doug Neidermeyer
+sn: Neidermeyer
+givenName: Doug
+displayName: Doug Neidermeyer
+sAMAccountName: dneidermeyer
+sAMAccountType: 805306368
+userPrincipalName: dneidermeyer@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: dneidermeyer@corp.adsim.local
+telephoneNumber: +1-555-0908
+title: Security Supervisor
+department: Physical Security
+company: Corp Industries
+description: ROTC commander - shot by own troops
+userPassword: P@ssw0rd!
+whenCreated: 20231002120000Z
+whenChanged: 20251001093000Z
+pwdLastSet: 133500005700000000
+lastLogon: 133600002850000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 2420
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:dneidermeyer@corp.adsim.local
+uSNCreated: 10058
+uSNChanged: 10558
+
+dn: CN=Carl Spackler,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Carl Spackler
+sn: Spackler
+givenName: Carl
+displayName: Carl Spackler
+sAMAccountName: cspackler
+sAMAccountType: 805306368
+userPrincipalName: cspackler@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: cspackler@corp.adsim.local
+telephoneNumber: +1-555-1001
+title: Grounds Maintenance Lead
+department: Facilities
+company: Corp Industries
+description: Licensed to kill gophers
+userPassword: P@ssw0rd!
+whenCreated: 20231103120000Z
+whenChanged: 20251101093000Z
+pwdLastSet: 133500005800000000
+lastLogon: 133600002900000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 703
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:cspackler@corp.adsim.local
+uSNCreated: 10059
+uSNChanged: 10559
+
+dn: CN=Ty Webb,OU=Executive,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Ty Webb
+sn: Webb
+givenName: Ty
+displayName: Ty Webb
+sAMAccountName: twebb
+sAMAccountType: 805306368
+userPrincipalName: twebb@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: twebb@corp.adsim.local
+telephoneNumber: +1-555-1002
+title: Board Member
+department: Executive Office
+company: Corp Industries
+description: Be the ball
+userPassword: P@ssw0rd!
+whenCreated: 20231204120000Z
+whenChanged: 20251201093000Z
+pwdLastSet: 133500005900000000
+lastLogon: 133600002950000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 1957
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:twebb@corp.adsim.local
+uSNCreated: 10060
+uSNChanged: 10560
+
+dn: CN=Al Czervik,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Al Czervik
+sn: Czervik
+givenName: Al
+displayName: Al Czervik
+sAMAccountName: aczervik
+sAMAccountType: 805306368
+userPrincipalName: aczervik@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: aczervik@corp.adsim.local
+telephoneNumber: +1-555-1003
+title: Client Relations Director
+department: Sales
+company: Corp Industries
+description: Hey everybody were all gonna get laid
+userPassword: P@ssw0rd!
+whenCreated: 20230105120000Z
+whenChanged: 20250101093000Z
+pwdLastSet: 133500006000000000
+lastLogon: 133600003000000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 877
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:aczervik@corp.adsim.local
+uSNCreated: 10061
+uSNChanged: 10561
+
+dn: CN=Elihu Smails,OU=Executive,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Elihu Smails
+sn: Smails
+givenName: Elihu
+displayName: Elihu Smails
+sAMAccountName: esmails
+sAMAccountType: 805306368
+userPrincipalName: esmails@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: esmails@corp.adsim.local
+telephoneNumber: +1-555-1004
+title: General Counsel
+department: Legal
+company: Corp Industries
+description: Judge - youll get nothing and like it
+userPassword: P@ssw0rd!
+whenCreated: 20230206120000Z
+whenChanged: 20250201093000Z
+pwdLastSet: 133500006100000000
+lastLogon: 133600003050000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 3163
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:esmails@corp.adsim.local
+uSNCreated: 10062
+uSNChanged: 10562
+
+dn: CN=Danny Noonan,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Danny Noonan
+sn: Noonan
+givenName: Danny
+displayName: Danny Noonan
+sAMAccountName: dnoonan
+sAMAccountType: 805306368
+userPrincipalName: dnoonan@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: dnoonan@corp.adsim.local
+telephoneNumber: +1-555-1005
+title: Caddy Program Coordinator
+department: Operations
+company: Corp Industries
+description: The caddy with a dream
+userPassword: P@ssw0rd!
+whenCreated: 20230307120000Z
+whenChanged: 20250301093000Z
+pwdLastSet: 133500006200000000
+lastLogon: 133600003100000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 2327
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:dnoonan@corp.adsim.local
+uSNCreated: 10063
+uSNChanged: 10563
+
+dn: CN=Elliot Alderson,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Elliot Alderson
+sn: Alderson
+givenName: Elliot
+displayName: Elliot Alderson
+sAMAccountName: ealderson
+sAMAccountType: 805306368
+userPrincipalName: ealderson@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: ealderson@corp.adsim.local
+telephoneNumber: +1-555-1101
+title: Cybersecurity Engineer
+department: Information Security
+company: Corp Industries
+description: Hello friend - fsociety
+userPassword: P@ssw0rd!
+whenCreated: 20230408120000Z
+whenChanged: 20250401093000Z
+pwdLastSet: 133500006300000000
+lastLogon: 133600003150000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 3764
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:ealderson@corp.adsim.local
+uSNCreated: 10064
+uSNChanged: 10564
+
+dn: CN=Darlene Alderson,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Darlene Alderson
+sn: Alderson
+givenName: Darlene
+displayName: Darlene Alderson
+sAMAccountName: dalderson
+sAMAccountType: 805306368
+userPrincipalName: dalderson@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: dalderson@corp.adsim.local
+telephoneNumber: +1-555-1102
+title: Social Engineering Specialist
+department: Information Security
+company: Corp Industries
+description: fsociety core member
+userPassword: P@ssw0rd!
+whenCreated: 20230509120000Z
+whenChanged: 20250501093000Z
+pwdLastSet: 133500006400000000
+lastLogon: 133600003200000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 3038
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:dalderson@corp.adsim.local
+uSNCreated: 10065
+uSNChanged: 10565
+
+dn: CN=Tyrell Wellick,OU=Executive,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Tyrell Wellick
+sn: Wellick
+givenName: Tyrell
+displayName: Tyrell Wellick
+sAMAccountName: twellick
+sAMAccountType: 805306368
+userPrincipalName: twellick@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: twellick@corp.adsim.local
+telephoneNumber: +1-555-1103
+title: SVP of Technology
+department: Executive Office
+company: Corp Industries
+description: Bonsoir Elliot
+userPassword: P@ssw0rd!
+whenCreated: 20230610120000Z
+whenChanged: 20250601093000Z
+pwdLastSet: 133500006500000000
+lastLogon: 133600003250000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 1382
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:twellick@corp.adsim.local
+uSNCreated: 10066
+uSNChanged: 10566
+
+dn: CN=Angela Moss,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Angela Moss
+sn: Moss
+givenName: Angela
+displayName: Angela Moss
+sAMAccountName: amoss
+sAMAccountType: 805306368
+userPrincipalName: amoss@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: amoss@corp.adsim.local
+telephoneNumber: +1-555-1104
+title: Account Manager
+department: Client Services
+company: Corp Industries
+description: E Corp rising star
+userPassword: P@ssw0rd!
+whenCreated: 20230711120000Z
+whenChanged: 20250701093000Z
+pwdLastSet: 133500006600000000
+lastLogon: 133600003300000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 3082
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:amoss@corp.adsim.local
+uSNCreated: 10067
+uSNChanged: 10567
+
+dn: CN=Gabriel Shear,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Gabriel Shear
+sn: Shear
+givenName: Gabriel
+displayName: Gabriel Shear
+sAMAccountName: gshear
+sAMAccountType: 805306368
+userPrincipalName: gshear@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: gshear@corp.adsim.local
+telephoneNumber: +1-555-1201
+title: Black Ops Director
+department: Special Projects
+company: Corp Industries
+description: Misdirection - what the eyes see
+userPassword: P@ssw0rd!
+whenCreated: 20230812120000Z
+whenChanged: 20250801093000Z
+pwdLastSet: 133500006700000000
+lastLogon: 133600003350000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 2960
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:gshear@corp.adsim.local
+uSNCreated: 10068
+uSNChanged: 10568
+
+dn: CN=Stanley Jobson,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Stanley Jobson
+sn: Jobson
+givenName: Stanley
+displayName: Stanley Jobson
+sAMAccountName: sjobson
+sAMAccountType: 805306368
+userPrincipalName: sjobson@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: sjobson@corp.adsim.local
+telephoneNumber: +1-555-1202
+title: Senior Cryptographer
+department: Information Security
+company: Corp Industries
+description: World class hacker - under court order
+userPassword: P@ssw0rd!
+whenCreated: 20230913120000Z
+whenChanged: 20250901093000Z
+pwdLastSet: 133500006800000000
+lastLogon: 133600003400000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 1766
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:sjobson@corp.adsim.local
+uSNCreated: 10069
+uSNChanged: 10569
+
+dn: CN=Ginger Knowles,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Ginger Knowles
+sn: Knowles
+givenName: Ginger
+displayName: Ginger Knowles
+sAMAccountName: gknowles
+sAMAccountType: 805306368
+userPrincipalName: gknowles@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: gknowles@corp.adsim.local
+telephoneNumber: +1-555-1203
+title: Intelligence Analyst
+department: Intelligence
+company: Corp Industries
+description: DEA undercover operative
+userPassword: P@ssw0rd!
+whenCreated: 20231014120000Z
+whenChanged: 20251001093000Z
+pwdLastSet: 133500006900000000
+lastLogon: 133600003450000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 2237
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:gknowles@corp.adsim.local
+uSNCreated: 10070
+uSNChanged: 10570
+
+dn: CN=Brian Webb,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: person
+objectClass: organizationalPerson
+objectClass: inetOrgPerson
+objectClass: user
+cn: Brian Webb
+sn: Webb
+givenName: Brian
+displayName: Brian Webb
+sAMAccountName: bwebb
+sAMAccountType: 805306368
+userPrincipalName: bwebb@corp.adsim.local
+userAccountControl: 512
+objectCategory: CN=Person,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+primaryGroupID: 513
+instanceType: 4
+mail: bwebb@corp.adsim.local
+telephoneNumber: +1-555-1301
+title: Principal Engineer
+department: Engineering
+company: Corp Industries
+description: Vaultland creator and architect
+userPassword: P@ssw0rd!
+whenCreated: 20231115120000Z
+whenChanged: 20251101093000Z
+pwdLastSet: 133500007000000000
+lastLogon: 133600003500000000
+accountExpires: 0
+lockoutTime: 0
+logonCount: 634
+badPwdCount: 0
+codePage: 0
+countryCode: 0
+proxyAddresses: SMTP:bwebb@corp.adsim.local
+uSNCreated: 10071
+uSNChanged: 10571

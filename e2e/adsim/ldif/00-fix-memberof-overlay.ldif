@@ -1,0 +1,21 @@
+# Reconfigure the memberOf overlay to work with AD-style groups
+# The osixia image configures it for groupOfUniqueNames/uniqueMember by default.
+# We need it configured for our 'group' objectClass with 'member' attribute.
+# Uses changetype: so osixia processes with ldapmodify -Y EXTERNAL (cn=config access)
+
+dn: olcOverlay={0}memberof,olcDatabase={1}mdb,cn=config
+changetype: modify
+replace: olcMemberOfGroupOC
+olcMemberOfGroupOC: group
+-
+replace: olcMemberOfMemberAD
+olcMemberOfMemberAD: member
+
+# Fix ACLs: allow any authenticated user to read the directory (like real AD)
+# Default osixia ACLs only let cn=admin read — too restrictive for AD simulation
+dn: olcDatabase={1}mdb,cn=config
+changetype: modify
+replace: olcAccess
+olcAccess: {0}to * by dn.exact=gidNumber=0+uidNumber=0,cn=peercred,cn=external,cn=auth manage by * break
+olcAccess: {1}to attrs=userPassword,shadowLastChange by self write by dn="cn=admin,DC=corp,DC=adsim,DC=local" write by anonymous auth by * none
+olcAccess: {2}to * by self write by dn="cn=admin,DC=corp,DC=adsim,DC=local" write by users read by * none

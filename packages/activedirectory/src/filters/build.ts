@@ -22,7 +22,7 @@
  * in this directory outright.
  */
 
-import { AndFilter, EqualityFilter, type Filter, OrFilter, PresenceFilter } from 'ldapts'
+import { AndFilter, EqualityFilter, type Filter, NotFilter, OrFilter, PresenceFilter } from 'ldapts'
 
 import { isDistinguishedName } from '../dn/index.js'
 import { ConfigurationError } from '../errors.js'
@@ -61,14 +61,42 @@ export function any(...filters: Filter[]): Filter {
   return new OrFilter({ filters: present })
 }
 
-/** Matches every user object. Used by list-style operations. */
-export function allUsersFilter(): Filter {
-  return equals('objectCategory', OBJECT_CATEGORY.user)
+/** Builds `(!(filter))`. */
+export function not(filter: Filter): Filter {
+  return new NotFilter({ filter })
 }
 
-/** Matches every group object. Used by list-style operations. */
+/**
+ * Matches every user object.
+ *
+ * Filters on `objectClass` rather than `objectCategory`, which matters more
+ * than it looks. `(objectCategory=User)` works against Active Directory only
+ * because AD resolves the bare class name to that class's
+ * `defaultObjectCategory` DN. Every other LDAP server — including the
+ * OpenLDAP-backed simulators people test against — stores `objectCategory` as a
+ * plain string and compares it literally, so the shorthand matches nothing at
+ * all. The failure is silent: a lookup returns zero results rather than an
+ * error.
+ *
+ * @param excludeComputers - Adds `(!(objectClass=computer))`. Required on real
+ * Active Directory, where `computer` is a subclass of `user` and machine
+ * accounts would otherwise be returned as people.
+ *
+ * This is **not** safe to enable unconditionally. On a directory whose schema
+ * does not define `computer`, that filter item evaluates to *Undefined* per
+ * RFC 4511 §4.5.1, and `NOT Undefined` is also Undefined — so the enclosing
+ * `AND` matches nothing and every user lookup silently returns empty. The
+ * caller decides, based on whether the directory is actually AD.
+ */
+export function allUsersFilter({ excludeComputers = false } = {}): Filter {
+  return excludeComputers
+    ? all(equals('objectClass', 'user'), not(equals('objectClass', 'computer')))
+    : equals('objectClass', 'user')
+}
+
+/** Matches every group object. Portable across AD and OpenLDAP alike. */
 export function allGroupsFilter(): Filter {
-  return equals('objectCategory', OBJECT_CATEGORY.group)
+  return equals('objectClass', 'group')
 }
 
 /**
@@ -86,9 +114,9 @@ export function allGroupsFilter(): Filter {
  * filter *value*, never filter syntax.
  * @throws {ConfigurationError} if `username` is empty or whitespace.
  */
-export function userFilter(username: string): Filter {
+export function userFilter(username: string, options?: { excludeComputers?: boolean }): Filter {
   assertNonEmptyIdentifier(username, 'username')
-  const isUser = allUsersFilter()
+  const isUser = allUsersFilter(options)
 
   if (isDistinguishedName(username)) {
     return all(isUser, equals('distinguishedName', username))

@@ -1,0 +1,1095 @@
+# ============================================================
+# Groups - 40 Total with ~12 Members Each
+# Domain: corp.adsim.local
+# ============================================================
+
+dn: CN=Domain Admins,OU=Groups,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: group
+cn: Domain Admins
+sAMAccountName: Domain Admins
+sAMAccountType: 268435456
+groupType: -2147483646
+objectCategory: CN=Group,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+instanceType: 4
+description: Designated administrators of the domain
+whenCreated: 20230201000000Z
+whenChanged: 20250201000000Z
+uSNCreated: 30001
+uSNChanged: 30101
+member: CN=Administrator,CN=Users,DC=corp,DC=adsim,DC=local
+member: CN=Dade Murphy,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Elliot Alderson,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Thomas Anderson,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Kevin Flynn,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Martin Bishop,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=David Lightman,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Trinity,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Stanley Jobson,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Kate Libby,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Emmanuel Goldstein,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Alan Bradley,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Brian Webb,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+
+dn: CN=Domain Users,OU=Groups,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: group
+cn: Domain Users
+sAMAccountName: Domain Users
+sAMAccountType: 268435456
+groupType: -2147483646
+objectCategory: CN=Group,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+instanceType: 4
+description: All domain users
+whenCreated: 20230301000000Z
+whenChanged: 20250301000000Z
+uSNCreated: 30002
+uSNChanged: 30102
+member: CN=Administrator,CN=Users,DC=corp,DC=adsim,DC=local
+member: CN=Dade Murphy,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Kate Libby,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Emmanuel Goldstein,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Ramon Sanchez,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Paul Cook,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Joey Pardella,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Eugene Belford,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Thomas Anderson,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Trinity,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Morpheus,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Agent Smith,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Cypher Reagan,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Tank,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Dozer,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Switch,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Apoc,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Mouse,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Rick Deckard,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Roy Batty,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Rachael Tyrell,OU=Executive,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Pris Stratton,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Leon Kowalski,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Eldon Tyrell,OU=Executive,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Gaff,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Kevin Flynn,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Alan Bradley,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Ed Dillinger,OU=Executive,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Lora Baines,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Ram,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Clu,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=David Lightman,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Jennifer Mack,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Stephen Falken,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=John McKittrick,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Martin Bishop,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Cosmo,OU=Executive,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Darren Roskow,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Carl Arbogast,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Donald Crease,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Whistler,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Emmett Fitz-Hume,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Austin Millbarge,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Karen Boyer,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Ruby,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Clark Griswold,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Ellen Griswold,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Rusty Griswold,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Audrey Griswold,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Eddie Johnson,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Aunt Edna,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=John Blutarsky,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Eric Stratton,OU=Executive,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Larry Kroger,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Kent Dorfman,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Daniel Day,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Robert Hoover,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Vernon Wormer,OU=Executive,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Doug Neidermeyer,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Carl Spackler,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Ty Webb,OU=Executive,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Al Czervik,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Elihu Smails,OU=Executive,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Danny Noonan,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Elliot Alderson,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Darlene Alderson,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Tyrell Wellick,OU=Executive,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Angela Moss,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Gabriel Shear,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Stanley Jobson,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Ginger Knowles,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Brian Webb,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+
+dn: CN=Enterprise Admins,OU=Groups,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: group
+cn: Enterprise Admins
+sAMAccountName: Enterprise Admins
+sAMAccountType: 268435456
+groupType: -2147483640
+objectCategory: CN=Group,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+instanceType: 4
+description: Enterprise-wide administrative access
+whenCreated: 20230401000000Z
+whenChanged: 20250401000000Z
+uSNCreated: 30003
+uSNChanged: 30103
+member: CN=Administrator,CN=Users,DC=corp,DC=adsim,DC=local
+member: CN=Dade Murphy,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Elliot Alderson,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Kevin Flynn,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Eldon Tyrell,OU=Executive,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Thomas Anderson,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+
+dn: CN=Schema Admins,OU=Groups,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: group
+cn: Schema Admins
+sAMAccountName: Schema Admins
+sAMAccountType: 268435456
+groupType: -2147483640
+objectCategory: CN=Group,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+instanceType: 4
+description: Schema modification rights
+whenCreated: 20230501000000Z
+whenChanged: 20250501000000Z
+uSNCreated: 30004
+uSNChanged: 30104
+member: CN=Administrator,CN=Users,DC=corp,DC=adsim,DC=local
+member: CN=Kevin Flynn,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Alan Bradley,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Stephen Falken,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Thomas Anderson,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+
+dn: CN=Domain Controllers,OU=Groups,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: group
+cn: Domain Controllers
+sAMAccountName: Domain Controllers
+sAMAccountType: 268435456
+groupType: -2147483646
+objectCategory: CN=Group,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+instanceType: 4
+description: All domain controllers in the domain
+whenCreated: 20230601000000Z
+whenChanged: 20250601000000Z
+uSNCreated: 30005
+uSNChanged: 30105
+member: CN=svc_dns,OU=Service Accounts,DC=corp,DC=adsim,DC=local
+member: CN=svc_dhcp,OU=Service Accounts,DC=corp,DC=adsim,DC=local
+member: CN=svc_adfs,OU=Service Accounts,DC=corp,DC=adsim,DC=local
+member: CN=svc_ntp,OU=Service Accounts,DC=corp,DC=adsim,DC=local
+member: CN=svc_adconnect,OU=Service Accounts,DC=corp,DC=adsim,DC=local
+
+dn: CN=Group Policy Creator Owners,OU=Groups,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: group
+cn: Group Policy Creator Owners
+sAMAccountName: GPO Creator Owners
+sAMAccountType: 268435456
+groupType: -2147483646
+objectCategory: CN=Group,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+instanceType: 4
+description: Group Policy Object creation rights
+whenCreated: 20230701000000Z
+whenChanged: 20250701000000Z
+uSNCreated: 30006
+uSNChanged: 30106
+member: CN=Administrator,CN=Users,DC=corp,DC=adsim,DC=local
+member: CN=Emmanuel Goldstein,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Vernon Wormer,OU=Executive,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Elihu Smails,OU=Executive,OU=Corp Users,DC=corp,DC=adsim,DC=local
+
+dn: CN=DnsAdmins,OU=Groups,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: group
+cn: DnsAdmins
+sAMAccountName: DnsAdmins
+sAMAccountType: 268435456
+groupType: -2147483644
+objectCategory: CN=Group,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+instanceType: 4
+description: DNS Administrators
+whenCreated: 20230801000000Z
+whenChanged: 20250801000000Z
+uSNCreated: 30007
+uSNChanged: 30107
+member: CN=Administrator,CN=Users,DC=corp,DC=adsim,DC=local
+member: CN=Dade Murphy,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=David Lightman,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Carl Arbogast,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Ramon Sanchez,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=svc_dns,OU=Service Accounts,DC=corp,DC=adsim,DC=local
+
+dn: CN=Cert Publishers,OU=Groups,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: group
+cn: Cert Publishers
+sAMAccountName: Cert Publishers
+sAMAccountType: 268435456
+groupType: -2147483644
+objectCategory: CN=Group,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+instanceType: 4
+description: Enterprise certificate publication
+whenCreated: 20230901000000Z
+whenChanged: 20250901000000Z
+uSNCreated: 30008
+uSNChanged: 30108
+member: CN=Administrator,CN=Users,DC=corp,DC=adsim,DC=local
+member: CN=Alan Bradley,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Kate Libby,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=svc_pki,OU=Service Accounts,DC=corp,DC=adsim,DC=local
+member: CN=svc_ocsp,OU=Service Accounts,DC=corp,DC=adsim,DC=local
+
+dn: CN=Protected Users,OU=Groups,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: group
+cn: Protected Users
+sAMAccountName: Protected Users
+sAMAccountType: 268435456
+groupType: -2147483646
+objectCategory: CN=Group,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+instanceType: 4
+description: Protected credential group
+whenCreated: 20231001000000Z
+whenChanged: 20251001000000Z
+uSNCreated: 30009
+uSNChanged: 30109
+member: CN=Administrator,CN=Users,DC=corp,DC=adsim,DC=local
+member: CN=Eldon Tyrell,OU=Executive,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Tyrell Wellick,OU=Executive,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Cosmo,OU=Executive,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Ed Dillinger,OU=Executive,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Eric Stratton,OU=Executive,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Ty Webb,OU=Executive,OU=Corp Users,DC=corp,DC=adsim,DC=local
+
+dn: CN=Account Operators,OU=Groups,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: group
+cn: Account Operators
+sAMAccountName: Account Operators
+sAMAccountType: 268435456
+groupType: -2147483643
+objectCategory: CN=Group,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+instanceType: 4
+description: Account management operators
+whenCreated: 20231101000000Z
+whenChanged: 20251101000000Z
+uSNCreated: 30010
+uSNChanged: 30110
+member: CN=Administrator,CN=Users,DC=corp,DC=adsim,DC=local
+member: CN=Darren Roskow,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Larry Kroger,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Rusty Griswold,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Austin Millbarge,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Joey Pardella,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Carl Arbogast,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Darlene Alderson,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+
+dn: CN=IT Operations,OU=Groups,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: group
+cn: IT Operations
+sAMAccountName: IT Operations
+sAMAccountType: 268435456
+groupType: -2147483646
+objectCategory: CN=Group,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+instanceType: 4
+description: IT operations and helpdesk staff
+whenCreated: 20231201000000Z
+whenChanged: 20251201000000Z
+uSNCreated: 30011
+uSNChanged: 30111
+member: CN=Dade Murphy,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Kate Libby,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Ramon Sanchez,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Joey Pardella,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=David Lightman,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Darren Roskow,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Carl Arbogast,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Austin Millbarge,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Rusty Griswold,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Larry Kroger,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Elliot Alderson,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Darlene Alderson,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Stanley Jobson,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=svc_monitoring,OU=Service Accounts,DC=corp,DC=adsim,DC=local
+
+dn: CN=Security Team,OU=Groups,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: group
+cn: Security Team
+sAMAccountName: Security Team
+sAMAccountType: 268435456
+groupType: -2147483646
+objectCategory: CN=Group,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+instanceType: 4
+description: Information security personnel
+whenCreated: 20230101000000Z
+whenChanged: 20250101000000Z
+uSNCreated: 30012
+uSNChanged: 30112
+member: CN=Emmanuel Goldstein,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Eugene Belford,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Trinity,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Agent Smith,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Switch,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Rick Deckard,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Gaff,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=John McKittrick,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Martin Bishop,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Donald Crease,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Doug Neidermeyer,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Gabriel Shear,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Ramon Sanchez,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+
+dn: CN=Engineering,OU=Groups,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: group
+cn: Engineering
+sAMAccountName: Engineering
+sAMAccountType: 268435456
+groupType: -2147483646
+objectCategory: CN=Group,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+instanceType: 4
+description: Software and systems engineering
+whenCreated: 20230201000000Z
+whenChanged: 20250201000000Z
+uSNCreated: 30013
+uSNChanged: 30113
+member: CN=Paul Cook,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Thomas Anderson,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Apoc,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Mouse,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Kevin Flynn,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Alan Bradley,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Lora Baines,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Clu,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Stephen Falken,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Karen Boyer,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Clark Griswold,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Daniel Day,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Angela Moss,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Brian Webb,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Kate Libby,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+
+dn: CN=Network Operations,OU=Groups,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: group
+cn: Network Operations
+sAMAccountName: Network Operations
+sAMAccountType: 268435456
+groupType: -2147483646
+objectCategory: CN=Group,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+instanceType: 4
+description: Network infrastructure team
+whenCreated: 20230301000000Z
+whenChanged: 20250301000000Z
+uSNCreated: 30014
+uSNChanged: 30114
+member: CN=Joey Pardella,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Carl Arbogast,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Kate Libby,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Larry Kroger,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Stanley Jobson,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Robert Hoover,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Carl Spackler,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Cypher Reagan,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Tank,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=svc_dns,OU=Service Accounts,DC=corp,DC=adsim,DC=local
+member: CN=svc_dhcp,OU=Service Accounts,DC=corp,DC=adsim,DC=local
+member: CN=svc_radius,OU=Service Accounts,DC=corp,DC=adsim,DC=local
+
+dn: CN=Database Administrators,OU=Groups,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: group
+cn: Database Administrators
+sAMAccountName: Database Administrators
+sAMAccountType: 268435456
+groupType: -2147483646
+objectCategory: CN=Group,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+instanceType: 4
+description: DBA team
+whenCreated: 20230401000000Z
+whenChanged: 20250401000000Z
+uSNCreated: 30015
+uSNChanged: 30115
+member: CN=Thomas Anderson,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Kevin Flynn,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Alan Bradley,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Clu,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Stanley Jobson,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=David Lightman,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=svc_sqlserver,OU=Service Accounts,DC=corp,DC=adsim,DC=local
+member: CN=svc_postgres,OU=Service Accounts,DC=corp,DC=adsim,DC=local
+member: CN=svc_mysql,OU=Service Accounts,DC=corp,DC=adsim,DC=local
+member: CN=svc_oracle,OU=Service Accounts,DC=corp,DC=adsim,DC=local
+member: CN=svc_mongodb,OU=Service Accounts,DC=corp,DC=adsim,DC=local
+member: CN=svc_redis,OU=Service Accounts,DC=corp,DC=adsim,DC=local
+
+dn: CN=Cloud Operations,OU=Groups,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: group
+cn: Cloud Operations
+sAMAccountName: Cloud Operations
+sAMAccountType: 268435456
+groupType: -2147483646
+objectCategory: CN=Group,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+instanceType: 4
+description: Cloud infrastructure team
+whenCreated: 20230501000000Z
+whenChanged: 20250501000000Z
+uSNCreated: 30016
+uSNChanged: 30116
+member: CN=Dade Murphy,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Kate Libby,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Elliot Alderson,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Clu,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Apoc,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Mouse,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=svc_kubernetes,OU=Service Accounts,DC=corp,DC=adsim,DC=local
+member: CN=svc_docker,OU=Service Accounts,DC=corp,DC=adsim,DC=local
+member: CN=svc_terraform,OU=Service Accounts,DC=corp,DC=adsim,DC=local
+member: CN=svc_ansible,OU=Service Accounts,DC=corp,DC=adsim,DC=local
+member: CN=sa_awsssm,OU=Service Accounts,DC=corp,DC=adsim,DC=local
+member: CN=sa_azurearc,OU=Service Accounts,DC=corp,DC=adsim,DC=local
+
+dn: CN=DevOps Team,OU=Groups,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: group
+cn: DevOps Team
+sAMAccountName: DevOps Team
+sAMAccountType: 268435456
+groupType: -2147483646
+objectCategory: CN=Group,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+instanceType: 4
+description: CI/CD and automation
+whenCreated: 20230601000000Z
+whenChanged: 20250601000000Z
+uSNCreated: 30017
+uSNChanged: 30117
+member: CN=Clu,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Thomas Anderson,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Dade Murphy,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Kate Libby,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Paul Cook,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Apoc,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Daniel Day,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=svc_jenkins,OU=Service Accounts,DC=corp,DC=adsim,DC=local
+member: CN=svc_gitlab,OU=Service Accounts,DC=corp,DC=adsim,DC=local
+member: CN=svc_argocd,OU=Service Accounts,DC=corp,DC=adsim,DC=local
+member: CN=svc_sonarqube,OU=Service Accounts,DC=corp,DC=adsim,DC=local
+member: CN=svc_artifactory,OU=Service Accounts,DC=corp,DC=adsim,DC=local
+
+dn: CN=Executive Leadership,OU=Groups,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: group
+cn: Executive Leadership
+sAMAccountName: Executive Leadership
+sAMAccountType: 268435456
+groupType: -2147483646
+objectCategory: CN=Group,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+instanceType: 4
+description: C-suite and directors
+whenCreated: 20230701000000Z
+whenChanged: 20250701000000Z
+uSNCreated: 30018
+uSNChanged: 30118
+member: CN=Rachael Tyrell,OU=Executive,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Eldon Tyrell,OU=Executive,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Ed Dillinger,OU=Executive,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Cosmo,OU=Executive,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Eric Stratton,OU=Executive,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Vernon Wormer,OU=Executive,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Ty Webb,OU=Executive,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Elihu Smails,OU=Executive,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Tyrell Wellick,OU=Executive,OU=Corp Users,DC=corp,DC=adsim,DC=local
+
+dn: CN=Compliance Team,OU=Groups,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: group
+cn: Compliance Team
+sAMAccountName: Compliance Team
+sAMAccountType: 268435456
+groupType: -2147483646
+objectCategory: CN=Group,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+instanceType: 4
+description: Regulatory compliance staff
+whenCreated: 20230801000000Z
+whenChanged: 20250801000000Z
+uSNCreated: 30019
+uSNChanged: 30119
+member: CN=Agent Smith,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Vernon Wormer,OU=Executive,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Elihu Smails,OU=Executive,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Doug Neidermeyer,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=John McKittrick,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Donald Crease,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Angela Moss,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Ellen Griswold,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Gaff,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Ed Dillinger,OU=Executive,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Eugene Belford,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Ginger Knowles,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+
+dn: CN=Research and Development,OU=Groups,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: group
+cn: Research and Development
+sAMAccountName: R&D
+sAMAccountType: 268435456
+groupType: -2147483646
+objectCategory: CN=Group,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+instanceType: 4
+description: Research and development staff
+whenCreated: 20230901000000Z
+whenChanged: 20250901000000Z
+uSNCreated: 30020
+uSNChanged: 30120
+member: CN=Stephen Falken,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Lora Baines,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Kevin Flynn,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Alan Bradley,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Karen Boyer,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Angela Moss,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Clark Griswold,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Paul Cook,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Thomas Anderson,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Clu,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Daniel Day,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Mouse,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+
+dn: CN=Matrix Operatives,OU=Groups,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: group
+cn: Matrix Operatives
+sAMAccountName: Matrix Operatives
+sAMAccountType: 268435456
+groupType: -2147483646
+objectCategory: CN=Group,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+instanceType: 4
+description: Red pill takers and free minds
+whenCreated: 20231001000000Z
+whenChanged: 20251001000000Z
+uSNCreated: 30021
+uSNChanged: 30121
+member: CN=Thomas Anderson,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Trinity,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Morpheus,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Agent Smith,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Cypher Reagan,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Tank,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Dozer,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Switch,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Apoc,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Mouse,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+
+dn: CN=Hackers Elite,OU=Groups,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: group
+cn: Hackers Elite
+sAMAccountName: Hackers Elite
+sAMAccountType: 268435456
+groupType: -2147483646
+objectCategory: CN=Group,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+instanceType: 4
+description: The 1337 hacker crew from Hackers
+whenCreated: 20231101000000Z
+whenChanged: 20251101000000Z
+uSNCreated: 30022
+uSNChanged: 30122
+member: CN=Dade Murphy,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Kate Libby,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Emmanuel Goldstein,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Ramon Sanchez,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Paul Cook,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Joey Pardella,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Eugene Belford,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Kent Dorfman,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Angela Moss,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Emmett Fitz-Hume,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=John McKittrick,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Ed Dillinger,OU=Executive,OU=Corp Users,DC=corp,DC=adsim,DC=local
+
+dn: CN=Replicant Hunters,OU=Groups,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: group
+cn: Replicant Hunters
+sAMAccountName: Replicant Hunters
+sAMAccountType: 268435456
+groupType: -2147483646
+objectCategory: CN=Group,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+instanceType: 4
+description: Blade Runner unit
+whenCreated: 20231201000000Z
+whenChanged: 20251201000000Z
+uSNCreated: 30023
+uSNChanged: 30123
+member: CN=Rick Deckard,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Roy Batty,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Rachael Tyrell,OU=Executive,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Pris Stratton,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Leon Kowalski,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Eldon Tyrell,OU=Executive,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Gaff,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Emmett Fitz-Hume,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=David Lightman,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=John McKittrick,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=John Blutarsky,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Mouse,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+
+dn: CN=Grid Warriors,OU=Groups,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: group
+cn: Grid Warriors
+sAMAccountName: Grid Warriors
+sAMAccountType: 268435456
+groupType: -2147483646
+objectCategory: CN=Group,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+instanceType: 4
+description: Tron system programs and users
+whenCreated: 20230101000000Z
+whenChanged: 20250101000000Z
+uSNCreated: 30024
+uSNChanged: 30124
+member: CN=Kevin Flynn,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Alan Bradley,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Ed Dillinger,OU=Executive,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Lora Baines,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Ram,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Clu,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Donald Crease,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Carl Spackler,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Emmett Fitz-Hume,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Morpheus,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Kate Libby,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Ginger Knowles,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+
+dn: CN=WOPR Operators,OU=Groups,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: group
+cn: WOPR Operators
+sAMAccountName: WOPR Operators
+sAMAccountType: 268435456
+groupType: -2147483646
+objectCategory: CN=Group,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+instanceType: 4
+description: WarGames missile defense crew
+whenCreated: 20230201000000Z
+whenChanged: 20250201000000Z
+uSNCreated: 30025
+uSNChanged: 30125
+member: CN=David Lightman,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Jennifer Mack,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Stephen Falken,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=John McKittrick,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Tank,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Morpheus,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Stanley Jobson,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Lora Baines,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Darlene Alderson,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Mouse,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Clark Griswold,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+
+dn: CN=Sneakers Red Team,OU=Groups,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: group
+cn: Sneakers Red Team
+sAMAccountName: Sneakers Red Team
+sAMAccountType: 268435456
+groupType: -2147483646
+objectCategory: CN=Group,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+instanceType: 4
+description: Professional penetration testers
+whenCreated: 20230301000000Z
+whenChanged: 20250301000000Z
+uSNCreated: 30026
+uSNChanged: 30126
+member: CN=Martin Bishop,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Cosmo,OU=Executive,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Darren Roskow,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Carl Arbogast,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Donald Crease,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Whistler,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Trinity,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Jennifer Mack,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Audrey Griswold,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Pris Stratton,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Vernon Wormer,OU=Executive,OU=Corp Users,DC=corp,DC=adsim,DC=local
+
+dn: CN=Griswold Family,OU=Groups,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: group
+cn: Griswold Family
+sAMAccountName: Griswold Family
+sAMAccountType: 268435456
+groupType: -2147483646
+objectCategory: CN=Group,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+instanceType: 4
+description: National Lampoon vacation crew
+whenCreated: 20230401000000Z
+whenChanged: 20250401000000Z
+uSNCreated: 30027
+uSNChanged: 30127
+member: CN=Emmett Fitz-Hume,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Austin Millbarge,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Karen Boyer,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Ruby,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Clark Griswold,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Ellen Griswold,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Ginger Knowles,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Donald Crease,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Gabriel Shear,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Kate Libby,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Brian Webb,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Dozer,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+
+dn: CN=Delta House,OU=Groups,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: group
+cn: Delta House
+sAMAccountName: Delta House
+sAMAccountType: 268435456
+groupType: -2147483646
+objectCategory: CN=Group,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+instanceType: 4
+description: Animal House fraternity members
+whenCreated: 20230501000000Z
+whenChanged: 20250501000000Z
+uSNCreated: 30028
+uSNChanged: 30128
+member: CN=Rusty Griswold,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Audrey Griswold,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Eddie Johnson,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Aunt Edna,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=John Blutarsky,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Eric Stratton,OU=Executive,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Larry Kroger,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Kent Dorfman,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Rick Deckard,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=John McKittrick,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Switch,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Dozer,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+
+dn: CN=Bushwood Members,OU=Groups,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: group
+cn: Bushwood Members
+sAMAccountName: Bushwood Members
+sAMAccountType: 268435456
+groupType: -2147483646
+objectCategory: CN=Group,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+instanceType: 4
+description: Caddyshack country club
+whenCreated: 20230601000000Z
+whenChanged: 20250601000000Z
+uSNCreated: 30029
+uSNChanged: 30129
+member: CN=Daniel Day,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Robert Hoover,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Vernon Wormer,OU=Executive,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Doug Neidermeyer,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Carl Spackler,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Brian Webb,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Rachael Tyrell,OU=Executive,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Martin Bishop,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Darren Roskow,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Ed Dillinger,OU=Executive,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Ruby,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Angela Moss,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+
+dn: CN=fsociety,OU=Groups,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: group
+cn: fsociety
+sAMAccountName: fsociety
+sAMAccountType: 268435456
+groupType: -2147483646
+objectCategory: CN=Group,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+instanceType: 4
+description: Mr. Robot revolution group
+whenCreated: 20230701000000Z
+whenChanged: 20250701000000Z
+uSNCreated: 30030
+uSNChanged: 30130
+member: CN=Ty Webb,OU=Executive,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Al Czervik,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Elihu Smails,OU=Executive,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Danny Noonan,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=John McKittrick,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Darlene Alderson,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Stephen Falken,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Eugene Belford,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Cypher Reagan,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Daniel Day,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Cosmo,OU=Executive,OU=Corp Users,DC=corp,DC=adsim,DC=local
+
+dn: CN=VPN Users,OU=Groups,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: group
+cn: VPN Users
+sAMAccountName: VPN Users
+sAMAccountType: 268435456
+groupType: -2147483646
+objectCategory: CN=Group,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+instanceType: 4
+description: Remote access VPN group
+whenCreated: 20230801000000Z
+whenChanged: 20250801000000Z
+uSNCreated: 30031
+uSNChanged: 30131
+member: CN=Joey Pardella,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Dade Murphy,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Karen Boyer,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Mouse,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=John McKittrick,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Pris Stratton,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Vernon Wormer,OU=Executive,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Daniel Day,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Cosmo,OU=Executive,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Ginger Knowles,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Thomas Anderson,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Paul Cook,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Darlene Alderson,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Clark Griswold,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+
+dn: CN=App-ServiceNow-Admins,OU=Groups,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: group
+cn: App-ServiceNow-Admins
+sAMAccountName: SN-Admins
+sAMAccountType: 268435456
+groupType: -2147483646
+objectCategory: CN=Group,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+instanceType: 4
+description: ServiceNow admin access
+whenCreated: 20230901000000Z
+whenChanged: 20250901000000Z
+uSNCreated: 30032
+uSNChanged: 30132
+member: CN=Ramon Sanchez,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Rusty Griswold,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Dade Murphy,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Darren Roskow,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Darlene Alderson,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Stanley Jobson,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=svc_splunk,OU=Service Accounts,DC=corp,DC=adsim,DC=local
+member: CN=sa_servicenow,OU=Service Accounts,DC=corp,DC=adsim,DC=local
+member: CN=Audrey Griswold,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Roy Batty,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Cypher Reagan,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Whistler,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+
+dn: CN=App-Jira-Users,OU=Groups,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: group
+cn: App-Jira-Users
+sAMAccountName: Jira-Users
+sAMAccountType: 268435456
+groupType: -2147483646
+objectCategory: CN=Group,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+instanceType: 4
+description: Jira project access
+whenCreated: 20231001000000Z
+whenChanged: 20251001000000Z
+uSNCreated: 30033
+uSNChanged: 30133
+member: CN=Alan Bradley,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Angela Moss,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Paul Cook,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Brian Webb,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Mouse,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Karen Boyer,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Elliot Alderson,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Kate Libby,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Darren Roskow,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Rusty Griswold,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Audrey Griswold,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Carl Spackler,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+
+dn: CN=App-Confluence-Users,OU=Groups,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: group
+cn: App-Confluence-Users
+sAMAccountName: Confluence-Users
+sAMAccountType: 268435456
+groupType: -2147483646
+objectCategory: CN=Group,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+instanceType: 4
+description: Confluence wiki access
+whenCreated: 20231101000000Z
+whenChanged: 20251101000000Z
+uSNCreated: 30034
+uSNChanged: 30134
+member: CN=Daniel Day,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Apoc,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Mouse,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Angela Moss,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Clark Griswold,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Carl Arbogast,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Dade Murphy,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Ramon Sanchez,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Darren Roskow,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Gaff,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Doug Neidermeyer,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Agent Smith,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+
+dn: CN=App-Splunk-Admins,OU=Groups,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: group
+cn: App-Splunk-Admins
+sAMAccountName: Splunk-Admins
+sAMAccountType: 268435456
+groupType: -2147483646
+objectCategory: CN=Group,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+instanceType: 4
+description: Splunk SIEM admin access
+whenCreated: 20231201000000Z
+whenChanged: 20251201000000Z
+uSNCreated: 30035
+uSNChanged: 30135
+member: CN=Emmanuel Goldstein,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Dade Murphy,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Elliot Alderson,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Trinity,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Martin Bishop,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Gabriel Shear,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=svc_splunk,OU=Service Accounts,DC=corp,DC=adsim,DC=local
+member: CN=svc_splunkidx,OU=Service Accounts,DC=corp,DC=adsim,DC=local
+member: CN=sa_siem,OU=Service Accounts,DC=corp,DC=adsim,DC=local
+member: CN=sa_qradar,OU=Service Accounts,DC=corp,DC=adsim,DC=local
+member: CN=sa_sentinel,OU=Service Accounts,DC=corp,DC=adsim,DC=local
+member: CN=sa_phantom,OU=Service Accounts,DC=corp,DC=adsim,DC=local
+
+dn: CN=App-AWS-Admins,OU=Groups,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: group
+cn: App-AWS-Admins
+sAMAccountName: AWS-Admins
+sAMAccountType: 268435456
+groupType: -2147483646
+objectCategory: CN=Group,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+instanceType: 4
+description: AWS console admin access
+whenCreated: 20230101000000Z
+whenChanged: 20250101000000Z
+uSNCreated: 30036
+uSNChanged: 30136
+member: CN=Kevin Flynn,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Dade Murphy,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Clu,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Kate Libby,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Elliot Alderson,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Thomas Anderson,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Alan Bradley,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=sa_awsssm,OU=Service Accounts,DC=corp,DC=adsim,DC=local
+member: CN=sa_awscli,OU=Service Accounts,DC=corp,DC=adsim,DC=local
+member: CN=svc_terraform,OU=Service Accounts,DC=corp,DC=adsim,DC=local
+member: CN=svc_kubernetes,OU=Service Accounts,DC=corp,DC=adsim,DC=local
+member: CN=svc_docker,OU=Service Accounts,DC=corp,DC=adsim,DC=local
+
+dn: CN=App-Azure-Contributors,OU=Groups,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: group
+cn: App-Azure-Contributors
+sAMAccountName: Azure-Contributors
+sAMAccountType: 268435456
+groupType: -2147483646
+objectCategory: CN=Group,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+instanceType: 4
+description: Azure subscription contributors
+whenCreated: 20230201000000Z
+whenChanged: 20250201000000Z
+uSNCreated: 30037
+uSNChanged: 30137
+member: CN=Kevin Flynn,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Alan Bradley,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Thomas Anderson,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Dade Murphy,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Paul Cook,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Apoc,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=sa_azurearc,OU=Service Accounts,DC=corp,DC=adsim,DC=local
+member: CN=svc_adconnect,OU=Service Accounts,DC=corp,DC=adsim,DC=local
+member: CN=svc_adconnecth,OU=Service Accounts,DC=corp,DC=adsim,DC=local
+member: CN=sa_azdevops,OU=Service Accounts,DC=corp,DC=adsim,DC=local
+member: CN=svc_terraform,OU=Service Accounts,DC=corp,DC=adsim,DC=local
+member: CN=sa_powerbi,OU=Service Accounts,DC=corp,DC=adsim,DC=local
+
+dn: CN=App-GitHub-Enterprise,OU=Groups,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: group
+cn: App-GitHub-Enterprise
+sAMAccountName: GH-Enterprise
+sAMAccountType: 268435456
+groupType: -2147483646
+objectCategory: CN=Group,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+instanceType: 4
+description: GitHub Enterprise access
+whenCreated: 20230301000000Z
+whenChanged: 20250301000000Z
+uSNCreated: 30038
+uSNChanged: 30138
+member: CN=Paul Cook,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Thomas Anderson,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Apoc,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Mouse,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Kevin Flynn,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Alan Bradley,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Lora Baines,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Clu,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=David Lightman,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Ramon Sanchez,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Kate Libby,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Carl Arbogast,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+
+dn: CN=App-Kubernetes-Admins,OU=Groups,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: group
+cn: App-Kubernetes-Admins
+sAMAccountName: K8s-Admins
+sAMAccountType: 268435456
+groupType: -2147483646
+objectCategory: CN=Group,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+instanceType: 4
+description: Kubernetes cluster admin access
+whenCreated: 20230401000000Z
+whenChanged: 20250401000000Z
+uSNCreated: 30039
+uSNChanged: 30139
+member: CN=Clu,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Thomas Anderson,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Dade Murphy,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Kate Libby,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Elliot Alderson,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Kevin Flynn,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Apoc,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=svc_kubernetes,OU=Service Accounts,DC=corp,DC=adsim,DC=local
+member: CN=svc_docker,OU=Service Accounts,DC=corp,DC=adsim,DC=local
+member: CN=svc_openshift,OU=Service Accounts,DC=corp,DC=adsim,DC=local
+member: CN=svc_rancher,OU=Service Accounts,DC=corp,DC=adsim,DC=local
+member: CN=svc_consul,OU=Service Accounts,DC=corp,DC=adsim,DC=local
+
+dn: CN=Remote Desktop Users,OU=Groups,DC=corp,DC=adsim,DC=local
+objectClass: top
+objectClass: group
+cn: Remote Desktop Users
+sAMAccountName: RDP Users
+sAMAccountType: 268435456
+groupType: -2147483646
+objectCategory: CN=Group,CN=Schema,CN=Configuration,DC=corp,DC=adsim,DC=local
+instanceType: 4
+description: Remote Desktop Protocol access
+whenCreated: 20230501000000Z
+whenChanged: 20250501000000Z
+uSNCreated: 30040
+uSNChanged: 30140
+member: CN=Paul Cook,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Al Czervik,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Ram,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Alan Bradley,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Carl Spackler,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Clark Griswold,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Whistler,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Clu,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Switch,OU=Security,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Kate Libby,OU=IT,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Karen Boyer,OU=Engineering,OU=Corp Users,DC=corp,DC=adsim,DC=local
+member: CN=Tank,OU=Operations,OU=Corp Users,DC=corp,DC=adsim,DC=local

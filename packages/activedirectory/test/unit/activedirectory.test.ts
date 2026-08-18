@@ -300,3 +300,39 @@ describe('ActiveDirectory', () => {
     })
   })
 })
+
+describe('ActiveDirectory against a directory without AD extensions', () => {
+  let directory: MockDirectory
+  let ad: ActiveDirectory
+
+  beforeEach(async () => {
+    // Models a plain LDAP server: bind names must parse as distinguished names.
+    directory = await startMockDirectory({ strictBindDn: true })
+    ad = new ActiveDirectory({
+      url: directory.url,
+      baseDN: BASE_DN,
+      username: CREDENTIALS.bindDn,
+      password: CREDENTIALS.bindPassword,
+      allowPlaintextCredentials: true,
+    })
+  })
+
+  afterEach(async () => {
+    await ad.dispose()
+    await directory.close()
+  })
+
+  it('reports a rejected bind name as a failed authentication, not an exception', async () => {
+    // Found by the live e2e suite: binding by userPrincipalName is an Active
+    // Directory extension, and a directory that rejects it returns
+    // `invalidDNSyntax`. Letting that escape means any login form is one odd
+    // username away from an unhandled exception.
+    await expect(ad.authenticate('someone@domain.com', 'password')).resolves.toBe(false)
+    await expect(ad.authenticate('DOMAIN\\someone', 'password')).resolves.toBe(false)
+    await expect(ad.authenticate('not a dn at all', 'password')).resolves.toBe(false)
+  })
+
+  it('still authenticates a well-formed distinguished name', async () => {
+    await expect(ad.authenticate(KNOWN_USER.dn, KNOWN_USER.password)).resolves.toBe(true)
+  })
+})

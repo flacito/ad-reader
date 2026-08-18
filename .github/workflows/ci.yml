@@ -107,6 +107,35 @@ jobs:
           fi
           echo "No write operations present in build output."
 
+  # The mock server is a faithful model of Active Directory, which is also its
+  # weakness: it agrees with whatever this library assumes. This job runs the
+  # same operations against an independently written LDAP server, which is how
+  # we learned that two filters returned zero results on anything but real AD.
+  e2e:
+    name: Live directory (e2e)
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-node@v5
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+
+      - name: Start the AD simulator
+        run: npm run e2e:up
+
+      - name: Run end-to-end tests
+        run: npm run test:e2e
+
+      - name: Simulator logs
+        if: failure()
+        run: npm run e2e:logs -- --tail 200 --no-follow
+
+      - name: Stop the AD simulator
+        if: always()
+        run: npm run e2e:down
+
   # A published tarball must be installable from a clean directory, with the
   # workspace dependency resolving to a real registry range rather than a local
   # link. This is the check that would have caught pnpm's `workspace:*`

@@ -179,6 +179,8 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). No live directory is needed — the test
 npm install && npm run check
 ```
 
+There is also a live end-to-end suite that runs against a real LDAP server in Docker (`npm run e2e:up && npm run test:e2e`). It exists because a mock written alongside a library agrees with whatever that library assumes — the live suite is what catches assumptions that are wrong, and it has already found six defects the mock suite passed. See [e2e/README.md](e2e/README.md).
+
 ## Credits
 
 Inspired by [`node-activedirectory2`](https://github.com/RenTechAdmin/node-activedirectory2), and through it the original [`node-activedirectory`](https://github.com/gheeres/node-activedirectory) by **George Heeres**, with later work by **James Sumners** and **Linkurious**. This project is a rewrite rather than a fork, but it inherits their hard-won knowledge of Active Directory's quirks — range retrieval, referral handling, and the many shapes a username can take — and it uses their behavioural test corpus as its conformance oracle.

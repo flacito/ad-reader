@@ -55,6 +55,7 @@ const RESULT = {
   OPERATIONS_ERROR: 1,
   NO_SUCH_OBJECT: 32,
   INVALID_CREDENTIALS: 49,
+  INVALID_DN_SYNTAX: 34,
   INSUFFICIENT_ACCESS: 50,
   UNWILLING_TO_PERFORM: 53,
 } as const
@@ -84,6 +85,15 @@ export interface MockDirectoryOptions {
    * switches to range retrieval, mimicking AD's `MaxValRange`.
    */
   maxValRange?: number
+  /**
+   * Reject bind names that are not well-formed distinguished names with
+   * `invalidDNSyntax`, the way a plain LDAP server does.
+   *
+   * Off by default, because accepting `user@domain` and `DOMAIN\\user` is what
+   * makes this a useful stand-in for Active Directory. Turn it on to model a
+   * directory *without* those extensions.
+   */
+  strictBindDn?: boolean
 }
 
 export class MockDirectory {
@@ -91,6 +101,7 @@ export class MockDirectory {
   readonly #entries: FixtureEntry[]
   readonly #credentials: Map<string, string>
   readonly #maxValRange: number
+  readonly #strictBindDn: boolean
   readonly #operations: RecordedOperation[] = []
   readonly #sockets = new Set<net.Socket>()
 
@@ -100,6 +111,7 @@ export class MockDirectory {
     this.#entries = buildDirectory()
     this.#credentials = buildCredentialTable()
     this.#maxValRange = options.maxValRange ?? 1500
+    this.#strictBindDn = options.strictBindDn ?? false
     this.#server = net.createServer((socket) => this.#handleConnection(socket))
   }
 
@@ -227,6 +239,15 @@ export class MockDirectory {
     const password = reader.readString(0x80) ?? ''
 
     this.#operations.push({ op: OP.BIND_REQUEST, name: 'bind', dn: name })
+
+    // Model a directory that insists the bind name parse as a DN. Real AD does
+    // not; plain LDAP servers do, and reject `user@domain` outright.
+    if (this.#strictBindDn && name !== '' && !/^[A-Za-z][\w-]*=/.test(name)) {
+      socket.write(
+        buildResult(messageId, OP.BIND_RESPONSE, RESULT.INVALID_DN_SYNTAX, 'invalid DN'),
+      )
+      return
+    }
 
     // An empty name and password is an anonymous bind, which this directory
     // permits so the anonymous code path can be exercised.
