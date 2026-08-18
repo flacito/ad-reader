@@ -9,7 +9,7 @@ revision.
 Requires Node ≥ 22 and pnpm 10.
 
 ```bash
-git clone https://github.com/btwebb/activedirectory2.git
+git clone https://github.com/flacito/activedirectory2.git
 cd activedirectory2
 pnpm install
 pnpm check     # lint + typecheck + test — the same gates CI runs
@@ -21,7 +21,7 @@ Useful scripts:
 | --- | --- |
 | `pnpm build` | Build all packages (dual ESM + CJS) |
 | `pnpm test` | Run the full suite against the in-process mock LDAP server |
-| `pnpm --filter @btwebb/activedirectory test:watch` | Watch mode |
+| `pnpm --filter @flacito/activedirectory test:watch` | Watch mode |
 | `pnpm lint` / `pnpm lint:fix` | ESLint, including the invariant rules |
 | `pnpm typecheck` | `tsc --noEmit`, strict |
 

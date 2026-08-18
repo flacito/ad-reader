@@ -6,7 +6,7 @@ Two routes. Pick based on how much code you have.
 
 ```diff
 - const ActiveDirectory = require('activedirectory2')
-+ const ActiveDirectory = require('@btwebb/activedirectory/compat')
++ const ActiveDirectory = require('@flacito/activedirectory/compat')
 ```
 
 The callback API is reproduced, including the `(opts, arg, callback)` argument
@@ -59,7 +59,7 @@ binding anonymously. Set `anonymous: true` if that was the intent.
 ## Route 2: use the modern API
 
 ```ts
-import { ActiveDirectory } from '@btwebb/activedirectory'
+import { ActiveDirectory } from '@flacito/activedirectory'
 
 const ad = new ActiveDirectory({
   url: 'ldaps://dc1.example.com',
@@ -111,7 +111,7 @@ const groups = await ad.getGroupMembershipForUser('jdoe')
 reopen the injection surface this library exists to close.
 
 ```ts
-import { all, equals } from '@btwebb/activedirectory'
+import { all, equals } from '@flacito/activedirectory'
 
 await ad.find({ filter: all(equals('objectClass', 'user'), equals('department', dept)) })
 ```

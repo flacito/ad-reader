@@ -1,5 +1,5 @@
 {
-  "name": "@btwebb/activedirectory-tui",
+  "name": "@flacito/activedirectory-tui",
   "version": "1.0.0",
   "description": "A read-only terminal UI for exploring Active Directory — built with Ink and React.",
   "author": "Claude (Anthropic)",
@@ -38,7 +38,7 @@
     "dev": "tsx src/cli.tsx"
   },
   "dependencies": {
-    "@btwebb/activedirectory": "workspace:*",
+    "@flacito/activedirectory": "workspace:*",
     "ink": "^7.1.1",
     "react": "^19.2.8"
   },

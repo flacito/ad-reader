@@ -7,6 +7,6 @@ export default defineConfig({
   sourcemap: true,
   clean: true,
   target: 'node22',
-  external: ['react', 'ink', '@btwebb/activedirectory'],
+  external: ['react', 'ink', '@flacito/activedirectory'],
   banner: { js: '#!/usr/bin/env node' },
 })

@@ -1,5 +1,5 @@
 {
-  "name": "@btwebb/activedirectory",
+  "name": "@flacito/activedirectory",
   "version": "1.0.0",
   "description": "Read-only Active Directory client for Node.js — TypeScript, promise-first, injection-safe. A ground-up rewrite inspired by node-activedirectory2.",
   "author": "Claude (Anthropic)",

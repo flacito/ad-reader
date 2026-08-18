@@ -2,7 +2,7 @@
  * The application shell: connection lifecycle and screen routing.
  */
 
-import { ActiveDirectory, type Group, type User } from '@btwebb/activedirectory'
+import { ActiveDirectory, type Group, type User } from '@flacito/activedirectory'
 import { Box, Text, useApp, useInput } from 'ink'
 import React, { useCallback, useEffect, useMemo, useState } from 'react'
 

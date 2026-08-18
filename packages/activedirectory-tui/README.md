@@ -1,13 +1,13 @@
-# @btwebb/activedirectory-tui
+# @flacito/activedirectory-tui
 
 **A read-only terminal UI for exploring Active Directory.** Built with Ink and React.
 
-[![npm version](https://img.shields.io/npm/v/@btwebb/activedirectory-tui.svg)](https://www.npmjs.com/package/@btwebb/activedirectory-tui)
-[![license](https://img.shields.io/npm/l/@btwebb/activedirectory-tui.svg)](LICENSE)
-[![read-only](https://img.shields.io/badge/directory%20access-read--only-brightgreen)](https://github.com/btwebb/activedirectory2/blob/main/SECURITY.md)
+[![npm version](https://img.shields.io/npm/v/@flacito/activedirectory-tui.svg)](https://www.npmjs.com/package/@flacito/activedirectory-tui)
+[![license](https://img.shields.io/npm/l/@flacito/activedirectory-tui.svg)](LICENSE)
+[![read-only](https://img.shields.io/badge/directory%20access-read--only-brightgreen)](https://github.com/flacito/activedirectory2/blob/main/SECURITY.md)
 
 ```bash
-npx @btwebb/activedirectory-tui
+npx @flacito/activedirectory-tui
 ```
 
 ## What it does
@@ -57,7 +57,7 @@ between machines, and ends up in backups.
 ## It cannot modify your directory
 
 Every operation is a read. This is enforced by the underlying
-[`@btwebb/activedirectory`](https://www.npmjs.com/package/@btwebb/activedirectory)
+[`@flacito/activedirectory`](https://www.npmjs.com/package/@flacito/activedirectory)
 library, whose client type does not expose `add`, `del`, `modify`, `modifyDN`,
 `compare`, or `exop` at all — so they are unreachable rather than merely unused.
 

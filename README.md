@@ -5,15 +5,15 @@
 **A read-only Active Directory client for Node.js.**
 TypeScript-native, promise-first, and structurally incapable of modifying your directory.
 
-[![CI](https://github.com/btwebb/activedirectory2/actions/workflows/ci.yml/badge.svg)](https://github.com/btwebb/activedirectory2/actions/workflows/ci.yml)
-[![CodeQL](https://github.com/btwebb/activedirectory2/actions/workflows/codeql.yml/badge.svg)](https://github.com/btwebb/activedirectory2/actions/workflows/codeql.yml)
-[![npm version](https://img.shields.io/npm/v/@btwebb/activedirectory.svg)](https://www.npmjs.com/package/@btwebb/activedirectory)
-[![npm downloads](https://img.shields.io/npm/dm/@btwebb/activedirectory.svg)](https://www.npmjs.com/package/@btwebb/activedirectory)
+[![CI](https://github.com/flacito/activedirectory2/actions/workflows/ci.yml/badge.svg)](https://github.com/flacito/activedirectory2/actions/workflows/ci.yml)
+[![CodeQL](https://github.com/flacito/activedirectory2/actions/workflows/codeql.yml/badge.svg)](https://github.com/flacito/activedirectory2/actions/workflows/codeql.yml)
+[![npm version](https://img.shields.io/npm/v/@flacito/activedirectory.svg)](https://www.npmjs.com/package/@flacito/activedirectory)
+[![npm downloads](https://img.shields.io/npm/dm/@flacito/activedirectory.svg)](https://www.npmjs.com/package/@flacito/activedirectory)
 [![provenance](https://img.shields.io/badge/npm-provenance-blue)](https://docs.npmjs.com/generating-provenance-statements)
 
-[![node](https://img.shields.io/node/v/@btwebb/activedirectory)](https://nodejs.org)
-[![types](https://img.shields.io/npm/types/@btwebb/activedirectory)](https://www.typescriptlang.org)
-[![license](https://img.shields.io/npm/l/@btwebb/activedirectory.svg)](LICENSE)
+[![node](https://img.shields.io/node/v/@flacito/activedirectory)](https://nodejs.org)
+[![types](https://img.shields.io/npm/types/@flacito/activedirectory)](https://www.typescriptlang.org)
+[![license](https://img.shields.io/npm/l/@flacito/activedirectory.svg)](LICENSE)
 [![runtime deps](https://img.shields.io/badge/runtime%20deps-1-brightgreen)](#why-this-exists)
 [![read-only](https://img.shields.io/badge/directory%20access-read--only-brightgreen)](SECURITY.md)
 
@@ -26,11 +26,11 @@ TypeScript-native, promise-first, and structurally incapable of modifying your d
 ## Quick start
 
 ```bash
-npm install @btwebb/activedirectory
+npm install @flacito/activedirectory
 ```
 
 ```ts
-import { ActiveDirectory } from '@btwebb/activedirectory'
+import { ActiveDirectory } from '@flacito/activedirectory'
 
 const ad = new ActiveDirectory({
   url: 'ldaps://dc1.example.com',
@@ -135,7 +135,7 @@ Large groups are handled automatically: paged searches and AD range retrieval (`
 ## Terminal UI
 
 ```bash
-npx @btwebb/activedirectory-tui
+npx @flacito/activedirectory-tui
 ```
 
 A read-only explorer built with Ink and React — search users and groups, inspect attributes, list group members, check nested membership, test authentication, and view the root DSE.
@@ -162,7 +162,7 @@ Existing `node-activedirectory2` code keeps working by changing one import:
 
 ```diff
 - const ActiveDirectory = require('activedirectory2')
-+ const ActiveDirectory = require('@btwebb/activedirectory/compat')
++ const ActiveDirectory = require('@flacito/activedirectory/compat')
 ```
 
 The callback API, argument overloading included, is reproduced. Three behaviours are deliberately *not* reproduced, because they were the bugs — see [`docs/MIGRATION.md`](docs/MIGRATION.md).

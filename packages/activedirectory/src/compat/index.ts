@@ -6,7 +6,7 @@
  *
  * ```diff
  * - const ActiveDirectory = require('activedirectory2')
- * + const ActiveDirectory = require('@btwebb/activedirectory/compat')
+ * + const ActiveDirectory = require('@flacito/activedirectory/compat')
  * ```
  *
  * ## What is deliberately different

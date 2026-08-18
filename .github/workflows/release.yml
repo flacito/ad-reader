@@ -69,7 +69,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: npm
-      url: https://www.npmjs.com/package/@btwebb/activedirectory
+      url: https://www.npmjs.com/package/@flacito/activedirectory
     permissions:
       contents: write
       # Required for npm provenance: the published package is cryptographically
@@ -89,13 +89,13 @@ jobs:
       - run: pnpm build
 
       - name: Publish library
-        run: pnpm --filter @btwebb/activedirectory publish --access public --no-git-checks --provenance
+        run: pnpm --filter @flacito/activedirectory publish --access public --no-git-checks --provenance
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
           NPM_CONFIG_PROVENANCE: 'true'
 
       - name: Publish TUI
-        run: pnpm --filter @btwebb/activedirectory-tui publish --access public --no-git-checks --provenance
+        run: pnpm --filter @flacito/activedirectory-tui publish --access public --no-git-checks --provenance
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
           NPM_CONFIG_PROVENANCE: 'true'
