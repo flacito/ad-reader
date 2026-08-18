@@ -72,8 +72,9 @@ jobs:
       url: https://www.npmjs.com/package/@flacito/activedirectory
     permissions:
       contents: write
-      # Required for npm provenance: the published package is cryptographically
-      # linked to this workflow run and this commit.
+      # Required for OIDC trusted publishing and for provenance attestation:
+      # the published package is cryptographically linked to this workflow run
+      # and this commit.
       id-token: write
     steps:
       - uses: actions/checkout@v5
@@ -85,20 +86,52 @@ jobs:
           node-version: 22
           cache: pnpm
           registry-url: https://registry.npmjs.org
+
+      # Trusted publishing requires npm >= 11.5.1; Node 22 still ships npm 10.x.
+      - name: Upgrade npm for trusted publishing
+        run: npm install -g npm@latest
+
       - run: pnpm install --frozen-lockfile
       - run: pnpm build
 
+      # Pack with pnpm, publish with npm — each tool doing the part only it can.
+      #
+      # pnpm must do the packing: the TUI depends on the library as
+      # `workspace:*`, which npm does not understand. `pnpm pack` rewrites it to
+      # the real version (verified: `workspace:*` -> `1.0.0`), so the published
+      # manifest is installable.
+      #
+      # npm must do the publishing: OIDC token exchange is an npm CLI feature,
+      # and pnpm does not document trusted-publishing support. Routing the
+      # publish through pnpm would quietly fall back to needing a long-lived
+      # token.
+      #
+      # With a trusted publisher configured on npmjs.com for this repo and
+      # workflow, NPM_TOKEN is unnecessary and provenance is automatic. The env
+      # var is kept so this works before that is set up — remove it once
+      # trusted publishing is confirmed.
+      - name: Pack packages
+        run: |
+          mkdir -p dist-packages
+          pnpm --filter @flacito/activedirectory pack --pack-destination "$PWD/dist-packages"
+          pnpm --filter @flacito/activedirectory-tui pack --pack-destination "$PWD/dist-packages"
+          ls -la dist-packages
+
+      # The library goes first: the TUI's manifest now pins an exact version of
+      # it, so publishing them the other way round would briefly reference a
+      # version that does not exist yet.
+      # The `[0-9]` is load-bearing: a bare `flacito-activedirectory-*.tgz`
+      # also matches `flacito-activedirectory-tui-1.0.0.tgz`, which would
+      # publish the TUI under the library's name.
       - name: Publish library
-        run: pnpm --filter @flacito/activedirectory publish --access public --no-git-checks --provenance
+        run: npm publish dist-packages/flacito-activedirectory-[0-9]*.tgz --access public
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
-          NPM_CONFIG_PROVENANCE: 'true'
 
       - name: Publish TUI
-        run: pnpm --filter @flacito/activedirectory-tui publish --access public --no-git-checks --provenance
+        run: npm publish dist-packages/flacito-activedirectory-tui-*.tgz --access public
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
-          NPM_CONFIG_PROVENANCE: 'true'
 
       - name: Create GitHub release
         uses: softprops/action-gh-release@v2
