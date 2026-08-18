@@ -253,6 +253,26 @@ export function buildDirectory(): FixtureEntry[] {
     })
   }
 
+  // A group large enough to exceed MaxValRange, so range retrieval is actually
+  // exercised. Without one, the range-walking code is dead weight in the test
+  // suite and only meets a real 5,000-member group in production.
+  entries.push({
+    dn: HUGE_GROUP.dn,
+    attributes: {
+      cn: HUGE_GROUP.cn,
+      distinguishedName: HUGE_GROUP.dn,
+      description: 'A group with more members than a single response can carry',
+      groupType: '1',
+      objectClass: ['group'],
+      objectCategory: GROUP_CATEGORY,
+      memberOf: [],
+      member: Array.from(
+        { length: HUGE_GROUP.memberCount },
+        (_unused, index) => `CN=Bulk Member ${index},OU=Domain Users,${BASE_DN}`,
+      ),
+    },
+  })
+
   // The distribution list is a group living outside OU=Domain Groups, which
   // catches code that assumes a single container.
   entries.push({
@@ -389,4 +409,18 @@ export const KNOWN_USER = {
 export const KNOWN_GROUP = {
   cn: 'My Users',
   dn: groupDn('My Users'),
+} as const
+
+/**
+ * A group whose membership exceeds what one LDAP response can carry.
+ *
+ * 3,500 members against a 1,500 `MaxValRange` means the directory returns
+ * `member;range=0-1499` and the client must walk three windows to see them all.
+ * A client that ignores range retrieval reads this group as having 1,500
+ * members and never knows it lost 2,000.
+ */
+export const HUGE_GROUP = {
+  cn: 'Huge Group',
+  dn: groupDn('Huge Group'),
+  memberCount: 3500,
 } as const

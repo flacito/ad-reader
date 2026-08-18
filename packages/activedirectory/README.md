@@ -176,7 +176,7 @@ Node.js **≥ 22**. Ships dual ESM and CommonJS builds with full type declaratio
 See [CONTRIBUTING.md](CONTRIBUTING.md). No live directory is needed — the test suite runs against an in-process mock AD server with a realistic schema fixture.
 
 ```bash
-pnpm install && pnpm check
+npm install && npm run check
 ```
 
 ## Credits

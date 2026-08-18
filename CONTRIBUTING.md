@@ -6,27 +6,47 @@ revision.
 
 ## Getting set up
 
-Requires Node ≥ 22 and pnpm 10.
+Requires Node ≥ 22 and npm 10 or later. npm workspaces links the two
+packages together; no extra tooling is needed.
 
 ```bash
 git clone https://github.com/flacito/activedirectory2.git
 cd activedirectory2
-pnpm install
-pnpm check     # lint + typecheck + test — the same gates CI runs
+npm install
+npm run check   # lint + typecheck + test — the same gates CI runs
 ```
 
 Useful scripts:
 
 | Command | Does |
 | --- | --- |
-| `pnpm build` | Build all packages (dual ESM + CJS) |
-| `pnpm test` | Run the full suite against the in-process mock LDAP server |
-| `pnpm --filter @flacito/activedirectory test:watch` | Watch mode |
-| `pnpm lint` / `pnpm lint:fix` | ESLint, including the invariant rules |
-| `pnpm typecheck` | `tsc --noEmit`, strict |
+| `npm run build` | Build all packages (dual ESM + CJS) |
+| `npm test` | Run the full suite against the in-process mock LDAP server |
+| `npm run test:watch -w @flacito/activedirectory` | Watch mode |
+| `npm run lint` / `npm run lint:fix` | ESLint, including the invariant rules |
+| `npm run typecheck` | `tsc --noEmit`, strict |
 
 No live Active Directory is needed. The test suite spins up a mock LDAP server
 with a realistic AD schema fixture on an ephemeral port.
+
+### Two packages, one repository
+
+`packages/activedirectory` is the library; `packages/activedirectory-tui` is the
+terminal UI. They are separate published packages on purpose: it keeps React and
+Ink out of the library's dependency graph, which is what a consumer's security
+scanner reads. A library that does not render anything should not put a React
+tree in front of every review.
+
+### One thing to watch: declare what you import
+
+npm hoists dependencies into a flat `node_modules`, so a package can import
+something it never declared and it will work locally — right up until it is
+installed on its own and does not. If you add an import, add it to that
+package's `package.json` too.
+
+CI catches the worst version of this: the `packaging` job packs each workspace
+and asserts every dependency in the published manifest is installable from the
+registry.
 
 ## The two invariants
 
@@ -68,7 +88,7 @@ username of `*` matched the entire directory. See
    parsing, or escaping, add a **property-based** test (`fast-check`) rather
    than only example-based ones — the interesting inputs are the ones nobody
    thought of.
-3. Keep `pnpm check` green.
+3. Keep `npm run check` green.
 4. Use [Conventional Commits](https://www.conventionalcommits.org/) —
    `feat:`, `fix:`, `docs:`, `chore:`, `test:`, `refactor:`. Release notes are
    generated from these.

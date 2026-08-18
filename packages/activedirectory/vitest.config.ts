@@ -9,6 +9,9 @@ export default defineConfig({
     hookTimeout: 20_000,
     coverage: {
       provider: 'v8',
+      // `lcov` is what Codecov consumes; without it the upload step has nothing
+      // to send and silently reports no coverage at all.
+      reporter: ['text', 'lcov', 'html'],
       include: ['src/**/*.ts'],
       exclude: ['src/**/*.d.ts', 'src/index.ts'],
       thresholds: {

@@ -1,7 +1,7 @@
 {
   "name": "@flacito/activedirectory-tui",
   "version": "1.0.0",
-  "description": "A read-only terminal UI for exploring Active Directory — built with Ink and React.",
+  "description": "A read-only terminal UI for exploring Active Directory \u2014 built with Ink and React.",
   "author": "Claude (Anthropic)",
   "license": "MIT",
   "type": "module",
@@ -38,7 +38,7 @@
     "dev": "tsx src/cli.tsx"
   },
   "dependencies": {
-    "@flacito/activedirectory": "workspace:*",
+    "@flacito/activedirectory": "^1.0.0",
     "ink": "^7.1.1",
     "react": "^19.2.8"
   },

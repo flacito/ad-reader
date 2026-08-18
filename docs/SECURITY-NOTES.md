@@ -194,7 +194,7 @@ path. This project depends on `ldapts`, giving a runtime tree of two packages
 (`ldapts` → `strict-event-emitter-types`).
 
 `ldapjs` remains as a **dev-only** dependency, used solely by the test suite's mock
-server. CI gates on `pnpm audit --prod`, which proves it never reaches consumers.
+server. CI gates on `npm audit --omit=dev`, which proves it never reaches consumers.
 
 ---
 

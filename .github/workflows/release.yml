@@ -4,11 +4,6 @@ on:
   push:
     tags: ['v*.*.*']
   workflow_dispatch:
-    inputs:
-      dry_run:
-        description: 'Build and verify without publishing'
-        type: boolean
-        default: true
 
 concurrency:
   group: release-${{ github.ref }}
@@ -17,11 +12,8 @@ concurrency:
 permissions:
   contents: read
 
-env:
-  PNPM_VERSION: 10.28.1
-
 jobs:
-  # Nothing is published until the full matrix is green. A release that skips
+  # Nothing is released until the full matrix is green. A release that skips
   # verification is just a faster way to ship a regression.
   verify:
     name: Verify (node ${{ matrix.node }})
@@ -32,19 +24,16 @@ jobs:
         node: [22, 24]
     steps:
       - uses: actions/checkout@v5
-      - uses: pnpm/action-setup@v4
-        with:
-          version: ${{ env.PNPM_VERSION }}
       - uses: actions/setup-node@v5
         with:
           node-version: ${{ matrix.node }}
-          cache: pnpm
-      - run: pnpm install --frozen-lockfile
-      - run: pnpm lint
-      - run: pnpm typecheck
-      - run: pnpm build
-      - run: pnpm test
-      - run: pnpm audit --prod --audit-level low
+          cache: npm
+      - run: npm ci
+      - run: npm run lint
+      - run: npm run typecheck
+      - run: npm run build
+      - run: npm test
+      - run: npm audit --omit=dev --audit-level low
 
   tag-check:
     name: Tag matches package version
@@ -52,15 +41,18 @@ jobs:
     if: startsWith(github.ref, 'refs/tags/v')
     steps:
       - uses: actions/checkout@v5
-      - name: Compare git tag to package.json version
+      - name: Compare git tag to package versions
         run: |
           TAG="${GITHUB_REF_NAME#v}"
-          PKG=$(node -p "require('./packages/activedirectory/package.json').version")
-          echo "tag=$TAG package=$PKG"
-          if [ "$TAG" != "$PKG" ]; then
-            echo "::error::Tag v$TAG does not match package version $PKG."
-            exit 1
-          fi
+          for pkg in packages/*/package.json; do
+            NAME=$(node -p "require('./$pkg').name")
+            VERSION=$(node -p "require('./$pkg').version")
+            echo "$NAME -> $VERSION (tag $TAG)"
+            if [ "$TAG" != "$VERSION" ]; then
+              echo "::error::Tag v$TAG does not match $NAME version $VERSION."
+              exit 1
+            fi
+          done
 
   publish:
     name: Publish to npm
@@ -72,64 +64,40 @@ jobs:
       url: https://www.npmjs.com/package/@flacito/activedirectory
     permissions:
       contents: write
-      # Required for OIDC trusted publishing and for provenance attestation:
-      # the published package is cryptographically linked to this workflow run
-      # and this commit.
+      # Required for OIDC trusted publishing and provenance attestation: the
+      # released package is cryptographically linked to this workflow run and
+      # this commit.
       id-token: write
     steps:
       - uses: actions/checkout@v5
-      - uses: pnpm/action-setup@v4
-        with:
-          version: ${{ env.PNPM_VERSION }}
       - uses: actions/setup-node@v5
         with:
           node-version: 22
-          cache: pnpm
+          cache: npm
           registry-url: https://registry.npmjs.org
 
       # Trusted publishing requires npm >= 11.5.1; Node 22 still ships npm 10.x.
       - name: Upgrade npm for trusted publishing
         run: npm install -g npm@latest
 
-      - run: pnpm install --frozen-lockfile
-      - run: pnpm build
+      - run: npm ci
+      - run: npm run build
 
-      # Pack with pnpm, publish with npm — each tool doing the part only it can.
-      #
-      # pnpm must do the packing: the TUI depends on the library as
-      # `workspace:*`, which npm does not understand. `pnpm pack` rewrites it to
-      # the real version (verified: `workspace:*` -> `1.0.0`), so the published
-      # manifest is installable.
-      #
-      # npm must do the publishing: OIDC token exchange is an npm CLI feature,
-      # and pnpm does not document trusted-publishing support. Routing the
-      # publish through pnpm would quietly fall back to needing a long-lived
-      # token.
-      #
       # With a trusted publisher configured on npmjs.com for this repo and
-      # workflow, NPM_TOKEN is unnecessary and provenance is automatic. The env
-      # var is kept so this works before that is set up — remove it once
-      # trusted publishing is confirmed.
-      - name: Pack packages
-        run: |
-          mkdir -p dist-packages
-          pnpm --filter @flacito/activedirectory pack --pack-destination "$PWD/dist-packages"
-          pnpm --filter @flacito/activedirectory-tui pack --pack-destination "$PWD/dist-packages"
-          ls -la dist-packages
-
-      # The library goes first: the TUI's manifest now pins an exact version of
-      # it, so publishing them the other way round would briefly reference a
-      # version that does not exist yet.
-      # The `[0-9]` is load-bearing: a bare `flacito-activedirectory-*.tgz`
-      # also matches `flacito-activedirectory-tui-1.0.0.tgz`, which would
-      # publish the TUI under the library's name.
-      - name: Publish library
-        run: npm publish dist-packages/flacito-activedirectory-[0-9]*.tgz --access public
+      # workflow, NPM_TOKEN is unnecessary and provenance is generated
+      # automatically. The token env var is kept so this works before that is
+      # set up — remove it once trusted publishing is confirmed.
+      #
+      # The library goes first: the TUI depends on it by version range, so
+      # releasing them the other way round would briefly reference a version
+      # that does not exist yet.
+      - name: Release library
+        run: npm publish --workspace @flacito/activedirectory --access public
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
 
-      - name: Publish TUI
-        run: npm publish dist-packages/flacito-activedirectory-tui-*.tgz --access public
+      - name: Release TUI
+        run: npm publish --workspace @flacito/activedirectory-tui --access public
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
 

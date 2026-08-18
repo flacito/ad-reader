@@ -8,7 +8,7 @@
 
 ## Checklist
 
-- [ ] `pnpm check` passes (lint, typecheck, tests)
+- [ ] `npm run check` passes (lint, typecheck, tests)
 - [ ] Tests added or updated for the change
 - [ ] Anything touching filters, DN parsing, or escaping has a **property-based** test
 - [ ] Public API changes are reflected in the README and types
