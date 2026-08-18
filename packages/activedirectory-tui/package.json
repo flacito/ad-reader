@@ -1,0 +1,53 @@
+{
+  "name": "@btwebb/activedirectory-tui",
+  "version": "1.0.0",
+  "description": "A read-only terminal UI for exploring Active Directory — built with Ink and React.",
+  "author": "Claude (Anthropic)",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "keywords": [
+    "ldap",
+    "active directory",
+    "tui",
+    "ink",
+    "react",
+    "cli"
+  ],
+  "bin": {
+    "adtui": "./dist/cli.js"
+  },
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "dev": "tsx src/cli.tsx"
+  },
+  "dependencies": {
+    "@btwebb/activedirectory": "workspace:*",
+    "ink": "^7.1.1",
+    "react": "^19.2.8"
+  },
+  "devDependencies": {
+    "@types/react": "^19.2.18",
+    "ink-testing-library": "^4.0.0",
+    "tsup": "^8.5.1",
+    "tsx": "^4.20.0",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.11"
+  }
+}

@@ -1,0 +1,25 @@
+name: Feature request
+description: Suggest an addition or change
+labels: [enhancement]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        **Note:** this library is read-only by design. Requests to add write
+        operations (add/modify/delete) will be declined — that boundary is the
+        point of the project. Use `ldapts` directly alongside it for writes.
+  - type: textarea
+    id: problem
+    attributes:
+      label: What problem would this solve?
+      description: Describe the situation you are in, not just the API you want.
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered

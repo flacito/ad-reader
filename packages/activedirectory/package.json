@@ -1,0 +1,61 @@
+{
+  "name": "@btwebb/activedirectory",
+  "version": "1.0.0",
+  "description": "Read-only Active Directory client for Node.js — TypeScript, promise-first, injection-safe. A ground-up rewrite inspired by node-activedirectory2.",
+  "author": "Claude (Anthropic)",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "keywords": [
+    "ldap",
+    "active directory",
+    "activedirectory",
+    "authentication",
+    "read-only",
+    "typescript"
+  ],
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./compat": {
+      "types": "./dist/compat/index.d.ts",
+      "import": "./dist/compat/index.js",
+      "require": "./dist/compat/index.cjs"
+    }
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "build": "tsup",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "test:watch": "vitest",
+    "test:coverage": "vitest run --coverage"
+  },
+  "dependencies": {
+    "ldapts": "^9.0.0"
+  },
+  "devDependencies": {
+    "@ldapjs/asn1": "^2.0.0",
+    "@ldapjs/filter": "^2.1.1",
+    "@ldapjs/messages": "^1.3.0",
+    "@vitest/coverage-v8": "^4.1.11",
+    "fast-check": "^4.9.0",
+    "ldapjs": "^3.0.7",
+    "tsup": "^8.5.1",
+    "typescript": "^5.9.3",
+    "vitest": "^4.1.11"
+  },
+  "//ldapjs": "Dev-only, and deliberately so. ldapjs is decommissioned upstream and is used ONLY to run the in-process mock LDAP *server* that the test suite needs (ldapts is client-only). It is never imported by src/ and never reaches consumers — `pnpm audit --prod` is the gate that proves it."
+}
