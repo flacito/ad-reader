@@ -90,7 +90,7 @@ export default tseslint.config(
   // This is the one place where a stray template literal is most likely to
   // become a filter, so the rule is deliberately stricter than elsewhere.
   {
-    files: ['packages/activedirectory/src/filters/**/*.ts'],
+    files: ['packages/ad-reader/src/filters/**/*.ts'],
     rules: {
       'no-restricted-syntax': [
         'error',
@@ -109,7 +109,7 @@ export default tseslint.config(
   // The TUI is a console application; it is allowed to write to stdout.
   // The mock server and tests exercise shapes the strict rules would reject.
   {
-    files: ['packages/activedirectory-tui/**/*.{ts,tsx}'],
+    files: ['packages/ad-reader-tui/**/*.{ts,tsx}'],
     rules: { 'no-console': 'off' },
   },
   {

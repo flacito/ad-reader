@@ -1,4 +1,4 @@
-# Contributing
+# Contributing to AD Reader
 
 Thanks for considering a contribution. This document covers what you need to be
 productive quickly, and the two design invariants that are not up for casual
@@ -10,8 +10,8 @@ Requires Node ≥ 22 and npm 10 or later. npm workspaces links the two
 packages together; no extra tooling is needed.
 
 ```bash
-git clone https://github.com/flacito/activedirectory2.git
-cd activedirectory2
+git clone https://github.com/flacito/ad-reader.git
+cd ad-reader
 npm install
 npm run check   # lint + typecheck + test — the same gates CI runs
 ```
@@ -22,7 +22,7 @@ Useful scripts:
 | --- | --- |
 | `npm run build` | Build all packages (dual ESM + CJS) |
 | `npm test` | Run the full suite against the in-process mock LDAP server |
-| `npm run test:watch -w @flacito/activedirectory` | Watch mode |
+| `npm run test:watch -w @flacito/ad-reader` | Watch mode |
 | `npm run lint` / `npm run lint:fix` | ESLint, including the invariant rules |
 | `npm run typecheck` | `tsc --noEmit`, strict |
 
@@ -47,7 +47,7 @@ found six defects that the mock suite passed — see [e2e/README.md](e2e/README.
 
 ### Two packages, one repository
 
-`packages/activedirectory` is the library; `packages/activedirectory-tui` is the
+`packages/ad-reader` is the library; `packages/ad-reader-tui` is the
 terminal UI. They are separate published packages on purpose: it keeps React and
 Ink out of the library's dependency graph, which is what a consumer's security
 scanner reads. A library that does not render anything should not put a React
@@ -81,7 +81,7 @@ If you need writes, use `ldapts` directly alongside this library.
 ### Filters are never built by string manipulation
 
 Use `escapeFilter` from `ldapts`, or the helpers in
-[`src/filters/build.ts`](packages/activedirectory/src/filters/build.ts):
+[`src/filters/build.ts`](packages/ad-reader/src/filters/build.ts):
 
 ```ts
 // Correct

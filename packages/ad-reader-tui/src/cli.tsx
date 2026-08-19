@@ -1,6 +1,9 @@
-#!/usr/bin/env node
 /**
- * Entry point for `adtui`.
+ * Entry point for `ad-reader`.
+ *
+ * No shebang here: tsup's `banner` option adds one to the bundle. A second copy
+ * in the source lands on line 2 of the output, where it is a syntax error
+ * rather than a comment — which breaks the published binary completely.
  */
 
 import { render } from 'ink'

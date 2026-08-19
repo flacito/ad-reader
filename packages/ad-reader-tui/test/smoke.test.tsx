@@ -14,11 +14,11 @@ import {
   CREDENTIALS,
   KNOWN_GROUP,
   KNOWN_USER,
-} from '../../activedirectory/test/mock-server/fixture.js'
+} from '../../ad-reader/test/mock-server/fixture.js'
 import {
   type MockDirectory,
   startMockDirectory,
-} from '../../activedirectory/test/mock-server/index.js'
+} from '../../ad-reader/test/mock-server/index.js'
 import { App } from '../src/app.js'
 
 /** Lets Ink flush effects and pending directory round trips. */
@@ -39,7 +39,7 @@ async function press(stdin: { write: (data: string) => void }, key: string): Pro
   await settle(25)
 }
 
-describe('adtui', () => {
+describe('ad-reader tui', () => {
   let directory: MockDirectory
 
   beforeEach(async () => {

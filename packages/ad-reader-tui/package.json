@@ -1,7 +1,7 @@
 {
-  "name": "@flacito/activedirectory-tui",
+  "name": "@flacito/ad-reader-tui",
   "version": "1.0.0",
-  "description": "A read-only terminal UI for exploring Active Directory \u2014 built with Ink and React.",
+  "description": "AD Reader TUI \u2014 a read-only terminal UI for exploring Active Directory, built with Ink and React.",
   "author": "Claude (Anthropic)",
   "license": "MIT",
   "type": "module",
@@ -11,13 +11,14 @@
   "keywords": [
     "ldap",
     "active directory",
+    "ad-reader",
     "tui",
     "ink",
     "react",
     "cli"
   ],
   "bin": {
-    "adtui": "./dist/cli.js"
+    "ad-reader": "./dist/cli.js"
   },
   "types": "./dist/index.d.ts",
   "exports": {
@@ -38,7 +39,7 @@
     "dev": "tsx src/cli.tsx"
   },
   "dependencies": {
-    "@flacito/activedirectory": "^1.0.0",
+    "@flacito/ad-reader": "^1.0.0",
     "ink": "^7.1.1",
     "react": "^19.2.8"
   },

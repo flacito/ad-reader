@@ -1,7 +1,7 @@
 {
-  "name": "@flacito/activedirectory",
+  "name": "@flacito/ad-reader",
   "version": "1.0.0",
-  "description": "Read-only Active Directory client for Node.js \u2014 TypeScript, promise-first, injection-safe. A ground-up rewrite inspired by node-activedirectory2.",
+  "description": "AD Reader \u2014 a read-only Active Directory client for Node.js. TypeScript, promise-first, injection-safe, and structurally incapable of modifying your directory.",
   "author": "Claude (Anthropic)",
   "license": "MIT",
   "type": "module",
@@ -12,6 +12,8 @@
     "ldap",
     "active directory",
     "activedirectory",
+    "ad",
+    "ad-reader",
     "authentication",
     "read-only",
     "typescript"

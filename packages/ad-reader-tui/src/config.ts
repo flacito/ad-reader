@@ -33,7 +33,7 @@ export interface TuiConfig {
   defaultProfile?: string
 }
 
-const CONFIG_PATH = join(homedir(), '.config', 'adtui', 'config.json')
+const CONFIG_PATH = join(homedir(), '.config', 'ad-reader', 'config.json')
 
 /** Flags accepted on the command line. */
 export interface CliFlags {
@@ -150,10 +150,10 @@ export async function loadConfig(flags: CliFlags): Promise<ConnectionProfile | u
 export const CONFIG_FILE_PATH = CONFIG_PATH
 
 export const HELP_TEXT = `
-  adtui — a read-only Active Directory explorer
+  ad-reader — a read-only Active Directory explorer
 
   Usage
-    $ adtui [options]
+    $ ad-reader [options]
 
   Options
     -u, --url <url>          Directory URL (ldaps://dc1.example.com)

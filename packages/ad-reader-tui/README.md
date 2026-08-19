@@ -1,13 +1,17 @@
-# @flacito/activedirectory-tui
+# AD Reader TUI
 
 **A read-only terminal UI for exploring Active Directory.** Built with Ink and React.
 
-[![npm version](https://img.shields.io/npm/v/@flacito/activedirectory-tui.svg)](https://www.npmjs.com/package/@flacito/activedirectory-tui)
-[![license](https://img.shields.io/npm/l/@flacito/activedirectory-tui.svg)](LICENSE)
-[![read-only](https://img.shields.io/badge/directory%20access-read--only-brightgreen)](https://github.com/flacito/activedirectory2/blob/main/SECURITY.md)
+Part of [AD Reader](https://github.com/flacito/ad-reader) — tooling to keep
+Active Directory queryable, safely, at shops still waiting on their identity
+migration.
+
+[![npm version](https://img.shields.io/npm/v/@flacito/ad-reader-tui.svg)](https://www.npmjs.com/package/@flacito/ad-reader-tui)
+[![license](https://img.shields.io/npm/l/@flacito/ad-reader-tui.svg)](LICENSE)
+[![read-only](https://img.shields.io/badge/directory%20access-read--only-brightgreen)](https://github.com/flacito/ad-reader/blob/main/SECURITY.md)
 
 ```bash
-npx @flacito/activedirectory-tui
+npx @flacito/ad-reader-tui
 ```
 
 ## What it does
@@ -22,7 +26,7 @@ npx @flacito/activedirectory-tui
 ## Usage
 
 ```bash
-adtui --url ldaps://dc1.example.com --base-dn "DC=example,DC=com" --username svc@example.com
+ad-reader --url ldaps://dc1.example.com --base-dn "DC=example,DC=com" --username svc@example.com
 ```
 
 | Flag | Meaning |
@@ -39,7 +43,7 @@ Also reads `AD_URL`, `AD_BASE_DN`, `AD_USERNAME`, and `AD_PASSWORD`.
 
 ### Config file
 
-`~/.config/adtui/config.json`:
+`~/.config/ad-reader/config.json`:
 
 ```json
 {
@@ -57,7 +61,7 @@ between machines, and ends up in backups.
 ## It cannot modify your directory
 
 Every operation is a read. This is enforced by the underlying
-[`@flacito/activedirectory`](https://www.npmjs.com/package/@flacito/activedirectory)
+[`@flacito/ad-reader`](https://www.npmjs.com/package/@flacito/ad-reader)
 library, whose client type does not expose `add`, `del`, `modify`, `modifyDN`,
 `compare`, or `exop` at all — so they are unreachable rather than merely unused.
 

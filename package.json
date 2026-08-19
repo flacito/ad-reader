@@ -1,8 +1,8 @@
 {
-  "name": "activedirectory-workspace",
+  "name": "ad-reader-workspace",
   "private": true,
   "version": "0.0.0",
-  "description": "Read-only TypeScript Active Directory client and TUI",
+  "description": "AD Reader \u2014 a read-only Active Directory client and terminal UI.",
   "author": "Claude (Anthropic)",
   "license": "MIT",
   "type": "module",
@@ -20,7 +20,7 @@
     "e2e:up": "docker compose -f e2e/adsim/docker-compose.yml --env-file e2e/e2e.env up -d --build --wait",
     "e2e:down": "docker compose -f e2e/adsim/docker-compose.yml --env-file e2e/e2e.env down -v",
     "e2e:logs": "docker compose -f e2e/adsim/docker-compose.yml --env-file e2e/e2e.env logs -f",
-    "test:e2e": "npm run test:e2e --workspace @flacito/activedirectory"
+    "test:e2e": "npm run test:e2e --workspace @flacito/ad-reader"
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",

@@ -1,4 +1,4 @@
-# Migrating from node-activedirectory2
+# Migrating to AD Reader from node-activedirectory2
 
 Two routes. Pick based on how much code you have.
 
@@ -6,7 +6,7 @@ Two routes. Pick based on how much code you have.
 
 ```diff
 - const ActiveDirectory = require('activedirectory2')
-+ const ActiveDirectory = require('@flacito/activedirectory/compat')
++ const ActiveDirectory = require('@flacito/ad-reader/compat')
 ```
 
 The callback API is reproduced, including the `(opts, arg, callback)` argument
@@ -59,7 +59,7 @@ binding anonymously. Set `anonymous: true` if that was the intent.
 ## Route 2: use the modern API
 
 ```ts
-import { ActiveDirectory } from '@flacito/activedirectory'
+import { ActiveDirectory } from '@flacito/ad-reader'
 
 const ad = new ActiveDirectory({
   url: 'ldaps://dc1.example.com',
@@ -111,7 +111,7 @@ const groups = await ad.getGroupMembershipForUser('jdoe')
 reopen the injection surface this library exists to close.
 
 ```ts
-import { all, equals } from '@flacito/activedirectory'
+import { all, equals } from '@flacito/ad-reader'
 
 await ad.find({ filter: all(equals('objectClass', 'user'), equals('department', dept)) })
 ```

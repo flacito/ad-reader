@@ -2,7 +2,7 @@
  * The application shell: connection lifecycle and screen routing.
  */
 
-import { ActiveDirectory, type Group, type User } from '@flacito/activedirectory'
+import { ActiveDirectory, type Group, type User } from '@flacito/ad-reader'
 import { Box, Text, useApp, useInput } from 'ink'
 import React, { useCallback, useEffect, useMemo, useState } from 'react'
 

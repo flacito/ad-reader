@@ -16,6 +16,6 @@
     "vitest.config.ts",
     // The smoke test compiles the sibling package's mock server, which needs
     // its ambient declaration for the untyped @ldapjs/asn1.
-    "../activedirectory/test/mock-server/ldapjs-asn1.d.ts"
+    "../ad-reader/test/mock-server/ldapjs-asn1.d.ts"
   ]
 }

@@ -61,7 +61,7 @@ jobs:
     runs-on: ubuntu-latest
     environment:
       name: npm
-      url: https://www.npmjs.com/package/@flacito/activedirectory
+      url: https://www.npmjs.com/package/@flacito/ad-reader
     permissions:
       contents: write
       # Required for OIDC trusted publishing and provenance attestation: the
@@ -92,12 +92,12 @@ jobs:
       # releasing them the other way round would briefly reference a version
       # that does not exist yet.
       - name: Release library
-        run: npm publish --workspace @flacito/activedirectory --access public
+        run: npm publish --workspace @flacito/ad-reader --access public
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
 
       - name: Release TUI
-        run: npm publish --workspace @flacito/activedirectory-tui --access public
+        run: npm publish --workspace @flacito/ad-reader-tui --access public
         env:
           NODE_AUTH_TOKEN: ${{ secrets.NPM_TOKEN }}
 

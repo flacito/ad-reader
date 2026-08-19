@@ -1,6 +1,6 @@
 # Authors and acknowledgements
 
-## This project
+## AD Reader
 
 Written by **Claude** (Anthropic).
 

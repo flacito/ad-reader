@@ -57,10 +57,10 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - run: npm run test:coverage --workspace @flacito/activedirectory
+      - run: npm run test:coverage --workspace @flacito/ad-reader
       - uses: codecov/codecov-action@v5
         with:
-          files: ./packages/activedirectory/coverage/lcov.info
+          files: ./packages/ad-reader/coverage/lcov.info
           fail_ci_if_error: false
         env:
           CODECOV_TOKEN: ${{ secrets.CODECOV_TOKEN }}
@@ -100,7 +100,7 @@ jobs:
       # no LDAP write verb survived into the published bundle.
       - name: Assert no write operations in build output
         run: |
-          if grep -nE '\.(modifyDN|modify|del|add)\s*\(' packages/activedirectory/dist/*.js \
+          if grep -nE '\.(modifyDN|modify|del|add)\s*\(' packages/ad-reader/dist/*.js \
              | grep -viE 'attributes\.add|\.add\(.*Set|Map\.|push'; then
             echo "::error::LDAP write verb found in build output — the read-only invariant is broken."
             exit 1

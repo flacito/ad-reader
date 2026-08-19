@@ -1,4 +1,4 @@
-# Security notes: what was wrong, and what replaced it
+# Security notes: what was wrong, and what AD Reader replaced it with
 
 This project exists because the library it replaces had defects that could not
 be patched out without rewriting its foundation. This document records them

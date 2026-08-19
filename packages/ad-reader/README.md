@@ -1,19 +1,19 @@
 <div align="center">
 
-# activedirectory
+# AD Reader
 
 **A read-only Active Directory client for Node.js.**
 TypeScript-native, promise-first, and structurally incapable of modifying your directory.
 
-[![CI](https://github.com/flacito/activedirectory2/actions/workflows/ci.yml/badge.svg)](https://github.com/flacito/activedirectory2/actions/workflows/ci.yml)
-[![CodeQL](https://github.com/flacito/activedirectory2/actions/workflows/codeql.yml/badge.svg)](https://github.com/flacito/activedirectory2/actions/workflows/codeql.yml)
-[![npm version](https://img.shields.io/npm/v/@flacito/activedirectory.svg)](https://www.npmjs.com/package/@flacito/activedirectory)
-[![npm downloads](https://img.shields.io/npm/dm/@flacito/activedirectory.svg)](https://www.npmjs.com/package/@flacito/activedirectory)
+[![CI](https://github.com/flacito/ad-reader/actions/workflows/ci.yml/badge.svg)](https://github.com/flacito/ad-reader/actions/workflows/ci.yml)
+[![CodeQL](https://github.com/flacito/ad-reader/actions/workflows/codeql.yml/badge.svg)](https://github.com/flacito/ad-reader/actions/workflows/codeql.yml)
+[![npm version](https://img.shields.io/npm/v/@flacito/ad-reader.svg)](https://www.npmjs.com/package/@flacito/ad-reader)
+[![npm downloads](https://img.shields.io/npm/dm/@flacito/ad-reader.svg)](https://www.npmjs.com/package/@flacito/ad-reader)
 [![provenance](https://img.shields.io/badge/npm-provenance-blue)](https://docs.npmjs.com/generating-provenance-statements)
 
-[![node](https://img.shields.io/node/v/@flacito/activedirectory)](https://nodejs.org)
-[![types](https://img.shields.io/npm/types/@flacito/activedirectory)](https://www.typescriptlang.org)
-[![license](https://img.shields.io/npm/l/@flacito/activedirectory.svg)](LICENSE)
+[![node](https://img.shields.io/node/v/@flacito/ad-reader)](https://nodejs.org)
+[![types](https://img.shields.io/npm/types/@flacito/ad-reader)](https://www.typescriptlang.org)
+[![license](https://img.shields.io/npm/l/@flacito/ad-reader.svg)](LICENSE)
 [![runtime deps](https://img.shields.io/badge/runtime%20deps-1-brightgreen)](#why-this-exists)
 [![read-only](https://img.shields.io/badge/directory%20access-read--only-brightgreen)](SECURITY.md)
 
@@ -23,14 +23,55 @@ TypeScript-native, promise-first, and structurally incapable of modifying your d
 
 ---
 
+## The intent
+
+Active Directory is not the future. Nobody is arguing otherwise.
+
+But "not the future" and "not still running your company" are very different
+statements, and plenty of shops are living in the gap between them. Manufacturing
+plants, hospitals, credit unions, universities, local government, the long tail of
+firms whose IT budget is a rounding error. The identity migration is on a roadmap.
+The roadmap slips. Meanwhile the payroll app still needs to know whether someone is
+in `Finance-Approvers`, and it needs to know that today.
+
+**AD Reader exists to keep that working, safely, until the sunset finally comes.**
+
+The library everyone reached for is at the end of its life: it sits on `ldapjs`,
+which is formally decommissioned, and its final dependency tree carries 44 known
+advisories. That is not a maintenance problem anyone can fix — there is no version
+to upgrade to. So teams get a choice between shipping known-vulnerable
+dependencies and rewriting an integration nobody wants to touch, in service of a
+system they are trying to leave.
+
+This is meant to be the boring third option. Swap one import, keep your code, and
+have your scanner go quiet.
+
+The design follows from that goal:
+
+- **It reads and nothing else.** Directory writes are unreachable, not merely
+  unused, so a security review of a legacy integration can stop at "this cannot
+  modify anything."
+- **The dependency tree is two packages.** Less to audit each quarter, less to
+  break the build when an advisory lands.
+- **A compatibility layer, so migration is one line.** Nobody should have to
+  rewrite working code to stop shipping CVEs.
+- **It works against non-AD directories too.** When you *do* migrate — to Samba,
+  to an LDAP-backed IdP, to whatever comes next — the queries keep working. The
+  end-to-end suite runs against a non-AD server precisely to prove that.
+
+Keeping the lights on is real engineering work. It deserves tools that are
+maintained, and it deserves not to be a security liability while you wait.
+
+---
+
 ## Quick start
 
 ```bash
-npm install @flacito/activedirectory
+npm install @flacito/ad-reader
 ```
 
 ```ts
-import { ActiveDirectory } from '@flacito/activedirectory'
+import { ActiveDirectory } from '@flacito/ad-reader'
 
 const ad = new ActiveDirectory({
   url: 'ldaps://dc1.example.com',
@@ -59,7 +100,7 @@ Nested groups are resolved by default, server-side, in a single round trip.
 
 ## Why this exists
 
-This is a ground-up rewrite inspired by [`node-activedirectory2`](https://github.com/RenTechAdmin/node-activedirectory2), which many of us have shipped for years and which is no longer maintainable. Its foundation, `ldapjs`, is [formally decommissioned](https://www.npmjs.com/package/ldapjs) — so there is no version to upgrade *to*, and every dependency-bump path dead-ends.
+AD Reader is a ground-up rewrite inspired by [`node-activedirectory2`](https://github.com/RenTechAdmin/node-activedirectory2), which many of us have shipped for years and which is no longer maintainable. Its foundation, `ldapjs`, is [formally decommissioned](https://www.npmjs.com/package/ldapjs) — so there is no version to upgrade *to*, and every dependency-bump path dead-ends.
 
 The differences that matter:
 
@@ -135,7 +176,7 @@ Large groups are handled automatically: paged searches and AD range retrieval (`
 ## Terminal UI
 
 ```bash
-npx @flacito/activedirectory-tui
+npx @flacito/ad-reader-tui
 ```
 
 A read-only explorer built with Ink and React — search users and groups, inspect attributes, list group members, check nested membership, test authentication, and view the root DSE.
@@ -162,7 +203,7 @@ Existing `node-activedirectory2` code keeps working by changing one import:
 
 ```diff
 - const ActiveDirectory = require('activedirectory2')
-+ const ActiveDirectory = require('@flacito/activedirectory/compat')
++ const ActiveDirectory = require('@flacito/ad-reader/compat')
 ```
 
 The callback API, argument overloading included, is reproduced. Three behaviours are deliberately *not* reproduced, because they were the bugs — see [`docs/MIGRATION.md`](docs/MIGRATION.md).
@@ -178,6 +219,8 @@ See [CONTRIBUTING.md](CONTRIBUTING.md). No live directory is needed — the test
 ```bash
 npm install && npm run check
 ```
+
+There is also a live end-to-end suite that runs against a real LDAP server in Docker (`npm run e2e:up && npm run test:e2e`). It exists because a mock written alongside a library agrees with whatever that library assumes — the live suite is what catches assumptions that are wrong, and it has already found six defects the mock suite passed. See [e2e/README.md](e2e/README.md).
 
 ## Credits
 
