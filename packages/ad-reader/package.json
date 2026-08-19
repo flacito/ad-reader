@@ -57,7 +57,7 @@
     "fast-check": "^4.9.0",
     "ldapjs": "^3.0.7",
     "tsup": "^8.5.1",
-    "typescript": "^5.9.3",
+    "typescript": "^7.0.2",
     "vitest": "^4.1.11"
   },
   "//ldapjs": "Dev-only, and deliberately so. ldapjs is decommissioned upstream and is used ONLY to run the in-process mock LDAP *server* that the test suite needs (ldapts is client-only). It is never imported by src/ and never reaches consumers \u2014 `npm audit --omit=dev` is the gate that proves it."
