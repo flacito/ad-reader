@@ -24,10 +24,10 @@
   },
   "devDependencies": {
     "@eslint/js": "^10.0.1",
-    "@types/node": "^26.2.0",
-    "eslint": "^10.8.1",
+    "@types/node": "^26.5.1",
+    "eslint": "^10.10.0",
     "typescript": "^5.9.3",
-    "typescript-eslint": "^8.67.0",
+    "typescript-eslint": "^8.70.0",
     "vitest": "^4.1.11"
   },
   "//typescript": "Pinned to 5.9.x deliberately: typescript-eslint 8.x declares a peer range of >=4.8.4 <6.1.0, so TypeScript 7 (the native compiler) cannot be adopted until typescript-eslint supports it. Revisit when it does.",
