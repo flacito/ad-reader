@@ -47,7 +47,7 @@
     "test:e2e": "vitest run --config vitest.e2e.config.ts"
   },
   "dependencies": {
-    "ldapts": "^9.0.0"
+    "ldapts": "^9.2.0"
   },
   "devDependencies": {
     "@ldapjs/asn1": "^2.0.0",
